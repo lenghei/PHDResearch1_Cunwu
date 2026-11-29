@@ -20,7 +20,7 @@ SIZES = ("all", "tiny", "small", "medium", "large")
 
 
 def load_input(path):
-    with path.open(encoding="utf-8", newline="") as stream:
+    with path.open(encoding="utf-8-sig", newline="") as stream:
         return list(csv.DictReader(stream))
 
 
@@ -467,6 +467,49 @@ def testdev_normal_refs(clean, augmentation, references, out):
                (.51, .245, .245), out / "normal_testdev_other_models_table.png")
 
 
+def static_gap_report(out):
+    path = SOURCE.parents[1] / "uav_03_fmd_static_gap"
+    policy_file = path / "static_gap_policy_summary.csv"
+    rules_file = path / "static_gap_rules.csv"
+    for file, digest in ((policy_file, "c9f5b935eaa8f12e29f63ec7427a11ddbcad7c724d154717f4f9d9905ba032e9"),
+                         (rules_file, "61b2bfea2fca813e8a84408f55642407f02c7ecefb5da14eabfd3191e1e05843")):
+        if hashlib.sha256(file.read_bytes()).hexdigest() != digest:
+            raise ValueError(f"Static coverage source changed: {file.name}")
+    rules = {r["leaf"]: r for r in load_input(rules_file)}
+    groups = [
+        (("Normal",), "Normal", "No added degradation in FM_P"),
+        (("Overexposed_mild", "Underexposed_mild"), "Mild over / underexposure",
+         "HSV value gain 0.6–1.4, no additive offset"),
+        (("Overexposed_strong", "Underexposed_strong", "LowLight"), "Strong exposure / low light",
+         "No additive offset. Gain 0.4 is outside the HSV range."),
+        (("Defocus_r3",), "Defocus radius 3", "Blur / MedianBlur at p=0.01 if available"),
+        (("Defocus_r6",), "Defocus radius 6", "No verified equivalent of the radius-6 kernel"),
+        (("Motion_k7", "Motion_k15", "Motion_k21"), "Motion blur k=7, 15, 21",
+         "Generic blur has no directional motion trajectory"),
+        (("Gauss_s5", "Gauss_s15", "Gauss_s30", "Shot_low", "Shot_high"), "Gaussian and shot noise",
+         "No default Gaussian or shot-noise transform"),
+        (("JPEG_q25", "JPEG_q50", "JPEG_q75"), "JPEG Q25 / Q50 / Q75",
+         "ImageCompression is disabled (p=0)"),
+        (("Haze_light", "Haze_dense", "Rain"), "Haze and rain", "No default haze or rain transform"),
+        (("Downscale_x1_5", "Downscale_x2"), "Downscale ×1.5 / ×2",
+         "Scale and Mosaic alter apparent object size.\nThey do not reproduce fixed downsample–upsample pixels."),
+        (("RollingShutter",), "Rolling shutter", "Shear and perspective default to 0.\nNo row-dependent transform."),
+    ]
+    assert sorted(leaf for keys, _, _ in groups for leaf in keys) == sorted(rules)
+    labels = {"IDENTITY": "Exact identity", "APPROXIMATE": "Approximate", "WEAK_PROXY": "Weak proxy", "GAP": "Static gap"}
+    rows = [(feature, evidence, labels[rules[keys[0]]["decision"]]) for keys, feature, evidence in groups]
+    assert all(len({rules[k]["decision"] for k in keys}) == 1 for keys, _, _ in groups)
+    plot_table(("FM_P condition", "Ultralytics 8.4.61 default source", "Static status"),
+               rows, (.28, .55, .17), out / "static_gap_8461_table.png")
+    policies = {r["policy_id"]: r for r in load_input(policy_file)}
+    count_rows = [(label, policies[key]["covered"], policies[key]["gap"], policies[key]["total"])
+                  for key, label in (("STRICT_IDENTITY", "Strict identity"),
+                                     ("BRIGHTNESS_ONLY_INTERMEDIATE", "Brightness-only proxy"),
+                                     ("SUPERVISOR_BROAD_PROXY", "Broad proxy"))]
+    plot_table(("Coverage rule", "Covered P", "Static Gap P", "Valid P"),
+               count_rows, (.40, .20, .20, .20), out / "static_gap_coverage_counts_table.png")
+
+
 def plot_report_tables(tables, out):
     rank_headers = ("Rank", "P", "D", "Overall", "Tiny", "Small", "Medium", "Large", "Latency (ms)")
     rank_widths = (.075, .070, .069, .111, .101, .108, .118, .103, .145)
@@ -659,6 +702,7 @@ def main():
     plot_augmentation(augmentation, out)
     plot_augmentation_levels(augmentation, out)
     plot_report_tables(tables, out)
+    static_gap_report(out)
 
 
 if __name__ == "__main__":
