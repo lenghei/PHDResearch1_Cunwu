@@ -15,3 +15,5 @@ Published summaries are in [reports/results](../reports/results/). Full runs
 remain in the local run store.
 
 Weeks 1–4 each use the `run.py` in their own directory as the main reproduction entry point. The default commands are CPU-only.
+
+[Experiment performance guide](PERFORMANCE_GUIDE.md)
