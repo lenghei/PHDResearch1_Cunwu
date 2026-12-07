@@ -1,0 +1,17 @@
+P,threshold,scope,actual_4D_state,actual_20D_state,missed_covered,omitted_passing_D
+V05,3,AP_only,GAP,GAP,False,
+V05,3,device_joint,GAP,GAP,False,
+V05,5,AP_only,GAP,GAP,False,
+V05,5,device_joint,GAP,GAP,False,
+V05,7,AP_only,GAP,GAP,False,
+V05,7,device_joint,GAP,GAP,False,
+V05,10,AP_only,GAP,GAP,False,
+V05,10,device_joint,GAP,GAP,False,
+V11,3,AP_only,COVERED,COVERED,False,D16|D18
+V11,3,device_joint,COVERED,COVERED,False,D16|D18
+V11,5,AP_only,GAP,UNCERTAIN,False,
+V11,5,device_joint,GAP,UNCERTAIN,False,
+V11,7,AP_only,GAP,GAP,False,
+V11,7,device_joint,GAP,GAP,False,
+V11,10,AP_only,GAP,GAP,False,
+V11,10,device_joint,GAP,GAP,False,

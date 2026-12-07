@@ -1,0 +1,63 @@
+{
+  "ExperimentID": "uav_08_failure_prediction",
+  "RunID": "prediction_refinement_20261207",
+  "status": "POST_HOC_CPU_ANALYSIS",
+  "files": {
+    "summary.json": {
+      "images_per_condition": 1610,
+      "cells": 4000,
+      "measured_P": 200,
+      "measured_D": 20,
+      "new_GPU_cells": 0,
+      "primary_original_threshold_pct": 10,
+      "focus_threshold_pct": 7,
+      "threshold_coverage": [
+        {
+          "threshold_pct": 3,
+          "total_P": 200,
+          "COVERED": 37,
+          "GAP": 155,
+          "UNCERTAIN": 8,
+          "PD_point_ge": 613,
+          "PD_joint_PASS": 483,
+          "PD_joint_FAIL": 3354,
+          "PD_joint_UNCERTAIN": 163
+        },
+        {
+          "threshold_pct": 5,
+          "total_P": 200,
+          "COVERED": 26,
+          "GAP": 169,
+          "UNCERTAIN": 5,
+          "PD_point_ge": 345,
+          "PD_joint_PASS": 227,
+          "PD_joint_FAIL": 3613,
+          "PD_joint_UNCERTAIN": 160
+        },
+        {
+          "threshold_pct": 7,
+          "total_P": 200,
+          "COVERED": 13,
+          "GAP": 177,
+          "UNCERTAIN": 10,
+          "PD_point_ge": 138,
+          "PD_joint_PASS": 79,
+          "PD_joint_FAIL": 3812,
+          "PD_joint_UNCERTAIN": 109
+        },
+        {
+          "threshold_pct": 10,
+          "total_P": 200,
+          "COVERED": 3,
+          "GAP": 190,
+          "UNCERTAIN": 7,
+          "PD_point_ge": 19,
+          "PD_joint_PASS": 3,
+          "PD_joint_FAIL": 3943,
+          "PD_joint_UNCERTAIN": 54
+        }
+      ],
+      "scope": "Limited historical Test-dev; previously exposed U configurations; mixed timing; no independent validation of refined model."
+    }
+  }
+}

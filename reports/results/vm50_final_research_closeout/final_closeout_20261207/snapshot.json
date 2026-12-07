@@ -1,0 +1,16 @@
+{
+  "ExperimentID": "vm50_final_research_closeout",
+  "RunID": "final_closeout_20261207",
+  "status": "CLOSEOUT_COMPLETED_WITH_SCIENTIFIC_LIMITATIONS",
+  "files": {
+    "summary.json": {
+      "images_per_condition": 1610,
+      "primary_pairs": 4000,
+      "existing_independent_cells": 80,
+      "new_GPU_evaluations": 0,
+      "training_arms_audited": 17,
+      "trained_weight_cells": 189,
+      "scope": "Historical evidence closeout; no new measurements"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "ExperimentID": "uav_10_final_validation",
+  "RunID": "execution_20261207_60cell",
+  "status": "COMPLETE_LIMITED_CONFIGURATION_HOLDOUT",
+  "files": {
+    "summary.json": {
+      "images_per_condition": 1610,
+      "planned_cells": 60,
+      "cells": 60,
+      "image_evaluations": 96600,
+      "existing_dual_D_cells": 16,
+      "combined_dual_D_cells": 40,
+      "full20_cases_completed": 2,
+      "original_primary_threshold_pct": 10,
+      "focus_threshold_pct": 7,
+      "old_primary_pairs": 4000,
+      "frozen_model_sha256": "900c7508b3ca28bb3e7da41e1d89eedec274f32dddb56d7983c43dcaf2ba151b",
+      "status": "COMPLETE_LIMITED_CONFIGURATION_HOLDOUT",
+      "scope": "Same previously used Test-dev images; known configuration holdout only"
+    }
+  }
+}

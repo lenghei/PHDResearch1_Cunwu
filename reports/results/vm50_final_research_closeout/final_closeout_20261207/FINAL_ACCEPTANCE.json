@@ -1,0 +1,32 @@
+{
+  "status": "CLOSEOUT_COMPLETED_WITH_SCIENTIFIC_LIMITATIONS",
+  "run_id": "final_closeout_20261207",
+  "experiment": "vm50_final_research_closeout",
+  "started_utc": "2026-12-07T10:33:54.201682+00:00",
+  "sealed_utc": "2026-12-07T10:58:47.647452+00:00",
+  "elapsed_seconds": 1493.44577,
+  "time_cap_hours": 24,
+  "new_GPU_evaluations": 0,
+  "new_training_epochs": 0,
+  "new_GPU_seconds": 0,
+  "original_primary_threshold": 10,
+  "sensitivity": [
+    3,
+    5,
+    7
+  ],
+  "raw_core_verified": 4080,
+  "extra_nonduplicate_receipts_verified": 435,
+  "training_arms_verified": 17,
+  "historical_trained_weight_cells": 189,
+  "UAVDT": "BLOCKED_CLASS_ANNOTATION_MISMATCH",
+  "figures": 10,
+  "figure_formats": [
+    "PNG 300dpi",
+    "PDF",
+    "SVG"
+  ],
+  "git_HEAD": "16898e210f2f32e264e51eca90dae589a1607b5f",
+  "git_push": false,
+  "stop": "No further experiments authorized; transition to author paper writing"
+}

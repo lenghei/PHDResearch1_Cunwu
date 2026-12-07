@@ -1,0 +1,20 @@
+{
+  "confusion_cells": 624,
+  "all_match": true,
+  "OOF_rows": 480000,
+  "grouped_P": 200,
+  "frozen_files": 5,
+  "actual_frozen_join": 60,
+  "matched_prediction_columns": [
+    "prediction_tiny_pct",
+    "prediction_lower90_pct",
+    "prediction_upper90_pct",
+    "prediction_state3",
+    "prediction_state5",
+    "prediction_state7",
+    "prediction_state10",
+    "candidate_rule",
+    "model_sha256"
+  ],
+  "no_refit": true
+}

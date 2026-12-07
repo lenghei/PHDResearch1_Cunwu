@@ -1,0 +1,274 @@
+{
+  "ExperimentID": "uav_10_final_validation",
+  "RunID": "cpu_frozen_20261207",
+  "status": "PARTIAL_CPU_AND_FROZEN_GPU_PENDING",
+  "schema": 2,
+  "bundle": "snapshot.json",
+  "SHA256": "e44a7ad4f3ac7c3161b94a80b8b5e201c994e9d497834ea3d403e03395819bea",
+  "files": {
+    "snapshot.json": "e44a7ad4f3ac7c3161b94a80b8b5e201c994e9d497834ea3d403e03395819bea",
+    "AUGMENTATION_TRAINING_FIGURE_DATA.csv": "c044f1e78bb223dd152682959d47ce8203bd8ff65c09af49135d3b625e54e020",
+    "BASE_4000_FIGURE_DATA.csv": "633240f93f54e0176683c926138c34ca3cbdbf5464954cb1207cbfedcc70ea6a",
+    "BASELINE_CONFUSION_MATRICES.csv": "a547f483ca6f8c007b1e5c0e7e2bc3a3b5da3cf8eff0da75c98b05d997dd2108",
+    "BASELINE_PREDICTIVE_COMPARISON.csv": "ebb1f0a83c23674b0e4a0da377cf5777b895792a5fffc7925c1f66096b8dcafb",
+    "CHECKPOINT_ADMISSION.csv": "34698e6e416b43d390a6128d430d0f89b5c60d7694869102aeeda4e323af459a",
+    "CONFUSION_MATRICES.csv": "6c0ca2c07831c600962bf5c55f9d727d5b2eaa7826a18b3a7912183a712d5bd2",
+    "DETECTOR_PRUNING.csv": "9a761c592e2b5f2e6a17e1695daddd7c168253cc70c72c855ec5d6dad9f94080",
+    "DETECTOR_RECOMMENDATION_REGRET.csv": "5fd76dc002c7d393482551a1e320dd6632e91c38c4dabda7711eb8ab5dc7a7d8",
+    "FEATURE_EMPIRICAL_GAP.csv": "ea7696aefdf89268bee469fe5b5c09e92c5e1c2476cc3f96079a99575f7ee436",
+    "FIGURE_MANIFEST.csv": "3da3c8e4347c75b8ad3608bc479908e47c90df5a4a01f8e4520e773e356dfb18",
+    "FINAL_AUGMENTATION_TRANSITIONS.csv": "719ccd74e59f0095d34bb9195aeb2c1de9f0b984944b1e1640d182499246a2a1",
+    "FINAL_NORMAL_COST.csv": "65ba6da31ed2e15d5e1ed9400cfab5ac50fa1b620ea0db9fe01b27640b542fef",
+    "FINAL_PREDICTION_ERRORS.csv": "75a71669ee71e726a826c7f45ef6301acb5698c049773d40e02d3126a36f988c",
+    "FINAL_RQ1_RQ4_EVIDENCE.csv": "7f05248d4e8e0f39304b0110593a2a204546d3ed43fea0d9f59dfb8169b9072d",
+    "FINAL_UNKNOWN_P_AUGMENTATION.csv": "34bf0c904e051564f96db50b099a34ecda25ffd8c3355439085b857632ca72b4",
+    "FINAL_VALIDATION_MANIFEST.csv": "c276a4038484c071fe86b0121db9cdeec06f9279d88c4b3debaa9bd1eef6d762",
+    "FROZEN_FAILURE_RULES.csv": "cfd1e80f94eb412a7c00795f7233f3d8be3ff70eb939bfe9aa501fe8f7c9fb24",
+    "FROZEN_PREDICTIONS.csv": "982028609fe9d14226967275c16bc7bfb456d98f5c96ad2c4810402eb4057eb6",
+    "HISTORY_REUSE_COUNTS.csv": "08e9966c6cf9c906d15f66c0d913348c349d0166075389bfb4c29470a927c913",
+    "NEAR_ZERO_PREDICTION.csv": "1dd37819c5ed45d4b95cb6fa12e85128eb1a43d433f2f4729f0085b78593d5b7",
+    "P_BEST_AP_BOUNDARY.csv": "22c1700727dac4b0ff01388a3ed9f7069527b26ae4af7fc39bde7ecc7662bcf5",
+    "PAPER_EVIDENCE_INDEX.csv": "0f8b477766213908bcc376a2a24a4d6cdec3ed496f501163ed944fce1b3f9e5b",
+    "PREDICTION_METRICS.csv": "bbea2fa911d4f03b47d46fa98297b26b46312155e1160396e91a9ac5b1e359f9",
+    "PREDICTION_VALIDATION_FIGURE_DATA.csv": "443abe634aaaa0e548fd2d1dd430ae450d93353cde365b437527b96a74b2f874",
+    "STATIC_GAP_FINAL_AUDIT.csv": "b2aaabce54d9b2b579d488456a4e3a96b5511b69888f2e958d149f6520ab5fd1",
+    "THRESHOLD_CONFUSIONS_SUMMARY.csv": "81877eddb5132bea185f38744f83ba9392eadf5894b6d552ca65d47807411827",
+    "UNKNOWN_P_AUGMENTATION_FIGURE_DATA.csv": "fc71fd1bd5d594317f736e0096fbf8bfdb0b724d9be260c5102f8612acf7e232"
+  },
+  "scope": "LIMITED_TESTDEV_CONFIGURATION_HOLDOUT",
+  "source_sha256": {
+    "campaign_4000_complete_20261204T163459Z/verified_measured_matrix.csv": "4328aa5d79adb53abb3057a12924c9c4b5f81a3d6d9530c8b35eda23274b88b4",
+    "final_prediction_20261206/GROUP_FOLDS.csv": "8d8608108ae8227c1b548d96cd9efe8e3f1e84eec0a80c020f3b2bec114ea83c",
+    "final_prediction_20261206/FROZEN_MODEL.joblib": "900c7508b3ca28bb3e7da41e1d89eedec274f32dddb56d7983c43dcaf2ba151b",
+    "final_prediction_20261206/prediction_summary.json": "a96929e628886ed1b539c03a462822c6695f06f7636864e379cc5ac1f9c98767",
+    "final_prediction_20261206/FROZEN_VALIDATION_PROTOCOL.json": "b44956b841c197d6350cdafe1968560ce4b179e9be539cfacaf4bfd822f6f910",
+    "validation20_8461_20261206T124142Z/authorization.json": "42d645b2157831358482c97f2cf9d84d2795a1e56ca9c800360678cb9147a6e8",
+    "final_prediction_20261206/FROZEN_PREDICTIONS.csv": "9fcb61211f71bbd5b744956ceb3fa9e9da34931110c65cab66c88eb711b949bd",
+    "final_prediction_20261206/FROZEN_UNSEEN_P_MANIFEST.csv": "0307da275d1be88735ff8df9878920cd5ff99ec43f02c376179684bd9e8148c0",
+    "validation20_8461_20261206T124142Z/INDEPENDENT_PREDICTION_VALIDATION.csv": "326afeedea2dae9e4f7394311d1a8175c67ab24d4d543a06b5491acb6792a75e",
+    "validation20_8461_20261206T124142Z/FINAL_20_CELL_RESULTS.csv": "fd319ccf1aa8336a9cf0ea5d16b9cd2af35767cf2d6ff3efbfa65c23675b356c",
+    "final_closeout_20261206/HISTORICAL_RAW_RECEIPT_AUDIT_FINAL.csv": "d9e249bc3408dc4b28f0c142978648257be32d7b263c66d6a00ef015f24cee41",
+    "final_prediction_20261206/HISTORICAL_EXPERIMENT_INDEX.csv": "ade2a87dab94f62d0c7930cb274585feb5d698753b04450f68363f2b88ed6d67",
+    "final_closeout_20261206/FINAL_HISTORY_DEDUP.csv": "2dd0dc42b7cc5ab20b0235effb56a17d19dc1f1dbdde229bebc9d9a01abcd6a0",
+    "final_closeout_20261206/FINAL_TRAINING_ARM_VERIFICATION.csv": "272f7ed7fc74713fb5d5d4ed39b530384a1279be07d680d76f8c6c27b4785cfd",
+    "final_closeout_20261206/HISTORICAL_SOURCE_SHA_VERIFICATION.csv": "2591fc4383ed6e0511b6750d4f85f080a865ae2df6df61fa6aa6d00600ae94bb",
+    "final_prediction_20261206/HISTORICAL_EXPOSURE_CANDIDATES.csv": "9a8dcbecff66c24421d2d334648acf817ce767ecc760e29fa0ed4efa39970a42",
+    "final_prediction_20261206/FMP_BDD_CATALOG.json": "7fe258850e30d1c07b5c37ba910a309a886751c322354476e21e4ffe5f088dd3",
+    "final_prediction_20261206/FULL_FMP_PREDICTIONS.csv": "3b5901cfecacc6ab8abc5b8a079c2912165958582d0ac6a1073a82dd86a771b5",
+    "final_prediction_20261206/OUT_OF_FOLD_PREDICTIONS.csv": "feec68fe73388729437d850e55b30bc4875642b40ec8915c86cc8db3188cb703",
+    "final_prediction_20261206/STATIC_SPECIALIZED_CELLS.csv": "f149453bd3d69d948f2a54695cb38ff713675cc8da04d9fab0ec28bd0fe838c9",
+    "final_prediction_20261206/FAILURE_RULES.csv": "cfd1e80f94eb412a7c00795f7233f3d8be3ff70eb939bfe9aa501fe8f7c9fb24",
+    "validation20_8461_20261206T124142Z/THRESHOLD_SENSITIVITY_RESULTS.csv": "2c5b9bb0c2de5ceac97fd73584713566d058846854eea6d9dd023bf03e7a2a1c",
+    "validation20_8461_20261206T124142Z/GUIDED_AUGMENTATION_THRESHOLD_TRANSITIONS.csv": "d0fefaf415605ab24952626259d19e5b2e9e5141f13e49a64450ec00299d460f",
+    "validation20_8461_20261206T124142Z/GUIDED_AUGMENTATION_VALIDATION.csv": "7b40239542016be5429f4f17d113e628b15191d7d9de1100f35a74a1ed842f1c",
+    "final_prediction_20261206/AUGMENTATION_PAIRED_EVIDENCE.csv": "31db5066216758726054383e5481249282b7aa4a84ea6a3a70fc946af1a7caff",
+    "final_closeout_20261206/FINAL_RQ1_RQ4_EVIDENCE.csv": "348ba546a975e0e3a08459732f0aeffaf2e792b169f3839582c00005f942e6a0"
+  },
+  "artifact_files": {
+    "AUGMENTATION_TRAINING_FIGURE_DATA.csv": {
+      "sha256": "c044f1e78bb223dd152682959d47ce8203bd8ff65c09af49135d3b625e54e020",
+      "size": 2539
+    },
+    "BASELINE_CONFUSION_MATRICES.csv": {
+      "sha256": "a547f483ca6f8c007b1e5c0e7e2bc3a3b5da3cf8eff0da75c98b05d997dd2108",
+      "size": 23463
+    },
+    "BASELINE_PREDICTIVE_COMPARISON.csv": {
+      "sha256": "ebb1f0a83c23674b0e4a0da377cf5777b895792a5fffc7925c1f66096b8dcafb",
+      "size": 25528
+    },
+    "BASE_4000_FIGURE_DATA.csv": {
+      "sha256": "633240f93f54e0176683c926138c34ca3cbdbf5464954cb1207cbfedcc70ea6a",
+      "size": 375014
+    },
+    "CHECKPOINT_ADMISSION.csv": {
+      "sha256": "34698e6e416b43d390a6128d430d0f89b5c60d7694869102aeeda4e323af459a",
+      "size": 2346
+    },
+    "CONFUSION_MATRICES.csv": {
+      "sha256": "6c0ca2c07831c600962bf5c55f9d727d5b2eaa7826a18b3a7912183a712d5bd2",
+      "size": 12005
+    },
+    "DETECTOR_PRUNING.csv": {
+      "sha256": "9a761c592e2b5f2e6a17e1695daddd7c168253cc70c72c855ec5d6dad9f94080",
+      "size": 2736
+    },
+    "DETECTOR_RECOMMENDATION_REGRET.csv": {
+      "sha256": "5fd76dc002c7d393482551a1e320dd6632e91c38c4dabda7711eb8ab5dc7a7d8",
+      "size": 718
+    },
+    "FEATURE_EMPIRICAL_GAP.csv": {
+      "sha256": "ea7696aefdf89268bee469fe5b5c09e92c5e1c2476cc3f96079a99575f7ee436",
+      "size": 13662
+    },
+    "FIGURE_MANIFEST.csv": {
+      "sha256": "3da3c8e4347c75b8ad3608bc479908e47c90df5a4a01f8e4520e773e356dfb18",
+      "size": 4677
+    },
+    "FINAL_AUGMENTATION_TRANSITIONS.csv": {
+      "sha256": "719ccd74e59f0095d34bb9195aeb2c1de9f0b984944b1e1640d182499246a2a1",
+      "size": 171026
+    },
+    "FINAL_NORMAL_COST.csv": {
+      "sha256": "65ba6da31ed2e15d5e1ed9400cfab5ac50fa1b620ea0db9fe01b27640b542fef",
+      "size": 59101
+    },
+    "FINAL_PREDICTION_ERRORS.csv": {
+      "sha256": "75a71669ee71e726a826c7f45ef6301acb5698c049773d40e02d3126a36f988c",
+      "size": 1713
+    },
+    "FINAL_RQ1_RQ4_EVIDENCE.csv": {
+      "sha256": "7f05248d4e8e0f39304b0110593a2a204546d3ed43fea0d9f59dfb8169b9072d",
+      "size": 1179
+    },
+    "FINAL_UNKNOWN_P_AUGMENTATION.csv": {
+      "sha256": "34bf0c904e051564f96db50b099a34ecda25ffd8c3355439085b857632ca72b4",
+      "size": 12871
+    },
+    "FINAL_VALIDATION_MANIFEST.csv": {
+      "sha256": "c276a4038484c071fe86b0121db9cdeec06f9279d88c4b3debaa9bd1eef6d762",
+      "size": 7454
+    },
+    "FROZEN_FAILURE_RULES.csv": {
+      "sha256": "cfd1e80f94eb412a7c00795f7233f3d8be3ff70eb939bfe9aa501fe8f7c9fb24",
+      "size": 4358
+    },
+    "FROZEN_PREDICTIONS.csv": {
+      "sha256": "982028609fe9d14226967275c16bc7bfb456d98f5c96ad2c4810402eb4057eb6",
+      "size": 57608
+    },
+    "HISTORY_REUSE_COUNTS.csv": {
+      "sha256": "08e9966c6cf9c906d15f66c0d913348c349d0166075389bfb4c29470a927c913",
+      "size": 306
+    },
+    "index.html": {
+      "sha256": "9eb684cee386d07cbbdd49dda1f1e69a13af6e6df6bae82560a0e252b672943c",
+      "size": 2378
+    },
+    "manifest.json": {
+      "sha256": "2e465a729f7a3183ed99553393e9f0ec26a7bda0b13846d4e5ee0c381332d24d",
+      "size": 14444
+    },
+    "NEAR_ZERO_PREDICTION.csv": {
+      "sha256": "1dd37819c5ed45d4b95cb6fa12e85128eb1a43d433f2f4729f0085b78593d5b7",
+      "size": 374
+    },
+    "PAPER_EVIDENCE_INDEX.csv": {
+      "sha256": "0f8b477766213908bcc376a2a24a4d6cdec3ed496f501163ed944fce1b3f9e5b",
+      "size": 3051
+    },
+    "PREDICTION_METRICS.csv": {
+      "sha256": "bbea2fa911d4f03b47d46fa98297b26b46312155e1160396e91a9ac5b1e359f9",
+      "size": 672
+    },
+    "PREDICTION_VALIDATION_FIGURE_DATA.csv": {
+      "sha256": "443abe634aaaa0e548fd2d1dd430ae450d93353cde365b437527b96a74b2f874",
+      "size": 2681
+    },
+    "P_BEST_AP_BOUNDARY.csv": {
+      "sha256": "22c1700727dac4b0ff01388a3ed9f7069527b26ae4af7fc39bde7ecc7662bcf5",
+      "size": 42322
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "c17e539218255a61e3995c80d01d309a51e1dc1005d2668628ad26003791bff7",
+      "size": 4618
+    },
+    "snapshot.json": {
+      "sha256": "e44a7ad4f3ac7c3161b94a80b8b5e201c994e9d497834ea3d403e03395819bea",
+      "size": 762
+    },
+    "STATIC_GAP_FINAL_AUDIT.csv": {
+      "sha256": "b2aaabce54d9b2b579d488456a4e3a96b5511b69888f2e958d149f6520ab5fd1",
+      "size": 2048
+    },
+    "THRESHOLD_CONFUSIONS_SUMMARY.csv": {
+      "sha256": "81877eddb5132bea185f38744f83ba9392eadf5894b6d552ca65d47807411827",
+      "size": 5121
+    },
+    "UNKNOWN_P_AUGMENTATION_FIGURE_DATA.csv": {
+      "sha256": "fc71fd1bd5d594317f736e0096fbf8bfdb0b724d9be260c5102f8612acf7e232",
+      "size": 863
+    },
+    "figures/01_4000_heatmap.pdf": {
+      "sha256": "2a1f42d1c1019a00ecac3950991baf269ade2c8347870eb17ada14ffcfa07ca2",
+      "size": 38721
+    },
+    "figures/01_4000_heatmap.png": {
+      "sha256": "62c2b53452908472334eb83e073aa8680fcc90917f89bf3de1cd500799fd7360",
+      "size": 235466
+    },
+    "figures/02_performance_boundary.pdf": {
+      "sha256": "93e26d7b35f65a37d45f171a38181aa12505dff53c629e59f955ce697760aeb4",
+      "size": 25813
+    },
+    "figures/02_performance_boundary.png": {
+      "sha256": "61437513f611004af519e694400a3ccaba96f08d54e26e5eb2cd4597ac34cc57",
+      "size": 439684
+    },
+    "figures/03_features_and_empirical_gap.pdf": {
+      "sha256": "e2efa5a3903a2c7e41ca0b4be8d6ab43f5379a633bcf9d27cbf662f7624efb3c",
+      "size": 19937
+    },
+    "figures/03_features_and_empirical_gap.png": {
+      "sha256": "e99618fcd0665ba4d631e2363367ae3e4cca780f75a14e753b5678f24e44a790",
+      "size": 343082
+    },
+    "figures/04_detector_pruning.pdf": {
+      "sha256": "b653a23d83a4963708c178d0d7b9033aed01ceddf492bf89bf5ab5f71d7d842f",
+      "size": 15757
+    },
+    "figures/04_detector_pruning.png": {
+      "sha256": "70691c218ed6f4eee4f9b98b3ad3a83e9f94802f0c442edc95e45f7232fb0e13",
+      "size": 201177
+    },
+    "figures/05_static_coverage_predictive_value.pdf": {
+      "sha256": "6a784ac53e9d9d9a322fe639ba5e55fbe5f8b7dda1ff8d7eeeb6c97405b5161e",
+      "size": 15262
+    },
+    "figures/05_static_coverage_predictive_value.png": {
+      "sha256": "a7e6a705f669e0cc247460df7b6925de398a220e68e9dff1ffe593982fd66d6f",
+      "size": 148145
+    },
+    "figures/06_grouped_baseline_prediction.pdf": {
+      "sha256": "7356327739bd56c9ae752020bd94a4428b92a8c710188805971246f5ff6357bb",
+      "size": 16683
+    },
+    "figures/06_grouped_baseline_prediction.png": {
+      "sha256": "46407d70e6b62d3dc1678067e95bf7fc97b3e7ba7e64111970c62b4afd91d6a3",
+      "size": 193141
+    },
+    "figures/07_prediction_validation.pdf": {
+      "sha256": "49360764e725741776c324479788621653c6f6add20744f3d5a16b5d0694bb1f",
+      "size": 18541
+    },
+    "figures/07_prediction_validation.png": {
+      "sha256": "c85735c22ebc9eb9ec661cd57d43247cb2a7fd16973f6fa10940a3c7f74aca94",
+      "size": 169551
+    },
+    "figures/09_augmentation_effects.pdf": {
+      "sha256": "fcfbb020ed60a09232f806840bdba26199c01d61cf6fdbbf39188b88a302909c",
+      "size": 35811
+    },
+    "figures/09_augmentation_effects.png": {
+      "sha256": "08987706218631a3285eed4ccf695e36a7cba8ed59f975897e12d2168ede7ad5",
+      "size": 247840
+    },
+    "figures/10_unknown_P_guided_augmentation.pdf": {
+      "sha256": "a91c44a5189dc0359418198419d141db739b6d39f7f0f0340bb562c2f2171420",
+      "size": 16076
+    },
+    "figures/10_unknown_P_guided_augmentation.png": {
+      "sha256": "9666c8e4054c1aae443a5d7d8c44612b25e318898be1f2aaf5712377a062cd27",
+      "size": 130854
+    }
+  },
+  "generators": {
+    "augmentation.py": "2a8d997354876b2f1760e2de35da8020e96ae3cf1f99f61a2f2cf5c3fecea789",
+    "execute.py": "5ae1863f49311d25bfa22637b783a8883f5ceee1aeb497313f49b0f63e3d19ce",
+    "figures.py": "e6bdb6385898ea39be40b01340f21846ec82ae13fba497d505ec4303ef9454ca",
+    "postprocess.py": "082731745567c8b9dd30272e6629350297499fda8a9711b4686bb411bc89f0ef",
+    "prepare.py": "cbbcd639deb450cddc9b3ea262dee3151026378437ea359c445f10e028eac5c4",
+    "seal.py": "7c34f0862d97b26bd4c4fc6d566fe30e00d557d2045dbdb12e5af76bc9bbec42",
+    "verify_old.py": "0fcb9f990d5098b7dbece375229d2a5cb3a2b549ad1a6fb303e0872c8333e12e"
+  }
+}

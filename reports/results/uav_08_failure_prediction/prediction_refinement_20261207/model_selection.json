@@ -1,0 +1,85 @@
+{
+  "scope": "POST_HOC_REFINEMENT; not new independent evaluation",
+  "seed": 20261207,
+  "selection_metric": "inner group MAE; historical 200 P only",
+  "final_choice": "blend",
+  "screen_choice": "family_HGB",
+  "screen_selection_objective": "inner groups: 4*false_high + missed_high; exploratory; NOT joint oracle",
+  "candidate_inner_7_cost": {
+    "attenuation_ridge": 0.07825,
+    "family_log_RF": 0.02475,
+    "family_HGB": 0.02025,
+    "family_log_HGB": 0.029,
+    "blend": 0.03425
+  },
+  "candidate_inner_MAE_pp": {
+    "attenuation_ridge": 0.431869568165007,
+    "family_log_RF": 0.3263045889367473,
+    "family_HGB": 0.27056961809826324,
+    "family_log_HGB": 0.30373394616940197,
+    "blend": 0.2612856662787559
+  },
+  "features": [
+    "motion",
+    "defocus",
+    "gaussian",
+    "shot",
+    "jpeg",
+    "haze",
+    "rain",
+    "downscale",
+    "overexposure",
+    "underexposure",
+    "rolling"
+  ],
+  "detector_features": [
+    "CLAHE_Pre",
+    "EndToEnd_NMSFree",
+    "FP16",
+    "FP32",
+    "FullFrame",
+    "Geometric_Default",
+    "HSV_Default",
+    "INT8",
+    "Infer1280",
+    "Infer1536",
+    "Infer640",
+    "Infer960",
+    "LEAF_YOLO",
+    "NMS",
+    "Nano",
+    "SAHI_Slicing",
+    "Small",
+    "TTA",
+    "Train1280",
+    "Train640",
+    "VisDrone_FT",
+    "YOLO11",
+    "YOLO26",
+    "YOLOv8"
+  ],
+  "sources": {
+    "verified_measured_matrix.csv": {
+      "RunID": "campaign_4000_complete_20261204T163459Z",
+      "sha256": "4328aa5d79adb53abb3057a12924c9c4b5f81a3d6d9530c8b35eda23274b88b4"
+    },
+    "GROUP_FOLDS.csv": {
+      "RunID": "final_prediction_20261206",
+      "sha256": "8d8608108ae8227c1b548d96cd9efe8e3f1e84eec0a80c020f3b2bec114ea83c"
+    },
+    "AP_PREDICTION_INTERVALS.csv": {
+      "RunID": "final_prediction_20261206",
+      "sha256": "11821f186879ca552b54df288f619f1e5808f89c3b996340924c57f79372f99e"
+    },
+    "FROZEN_PREDICTIONS.csv": {
+      "RunID": "final_prediction_20261206",
+      "sha256": "9fcb61211f71bbd5b744956ceb3fa9e9da34931110c65cab66c88eb711b949bd"
+    },
+    "FROZEN_UNSEEN_P_MANIFEST.csv": {
+      "RunID": "final_prediction_20261206",
+      "sha256": "0307da275d1be88735ff8df9878920cd5ff99ec43f02c376179684bd9e8148c0"
+    }
+  },
+  "sklearn": "1.9.1",
+  "script_sha256": "64626e9fb13b8e88bc490925e495947f8136f4e6608460d1b585e8f4dbf3051b"
+}

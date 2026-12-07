@@ -1,0 +1,9 @@
+threshold,scope,portfolio,P,COVERED,GAP,UNCERTAIN,confirmed_closures,guided_incremental_closures,plot_group,strategy,area,before_pct,after_pct,delta_pp,ci_low_pp,ci_high_pp,control_receipt_sha,guided_receipt_sha,paired_indices_sha256,before_state,after_state,shortfall_reduction_pp
+7,DEVICE_JOINT,original_20D,11,6.0,3.0,2.0,,,portfolio,,,,,,,,,,,,,
+7,DEVICE_JOINT,original_plus_available_control,11,6.0,2.0,3.0,,,portfolio,,,,,,,,,,,,,
+7,DEVICE_JOINT,expanded_20_plus_available_arms,11,8.0,2.0,1.0,0.0,0.0,portfolio,,,,,,,,,,,,,
+10,DEVICE_JOINT,original_20D,11,2.0,7.0,2.0,,,portfolio,,,,,,,,,,,,,
+10,DEVICE_JOINT,original_plus_available_control,11,2.0,6.0,3.0,,,portfolio,,,,,,,,,,,,,
+10,DEVICE_JOINT,expanded_20_plus_available_arms,11,2.0,5.0,4.0,0.0,0.0,portfolio,,,,,,,,,,,,,
+7,,,U05,,,,,,heldout_pair,NoiseAug,tiny,6.132619230568934,6.411592573356999,0.2789733427880652,0.0690276602959693,0.5600069357625649,380194776f873755503050cc9c11b8bdd70db3e4fb644d6a81e982587ee93760,8ec049ff646328a6e58834b1b089bc7bacfeb1c6bb05bad320c7de22c7ac669c,ede5ca592469099763d68fb0111f25e9d863d8fa31ac849bc295d96f265a1f7b,FAIL,UNCERTAIN,0.2789733427880652
+7,,,U06,,,,,,heldout_pair,HazeAug,tiny,3.0675190455985364,5.702239442209275,2.634720396610738,2.1431190851064845,3.1547416921995737,daaf1a49c13660e44aaf179a52a03b433bc305a75a691fa77c129cf72f02bc29,2d95daa7c6c0f0f1e7ab39389fd04330dba2dc55b537a5a2479729f3a68f8414,ede5ca592469099763d68fb0111f25e9d863d8fa31ac849bc295d96f265a1f7b,FAIL,FAIL,2.634720396610738

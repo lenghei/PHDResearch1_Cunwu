@@ -1,0 +1,110 @@
+{
+  "ExperimentID": "uav_08_failure_prediction",
+  "RunID": "final_paper_figures_20261206",
+  "status": "SEALED_LIMITED_STUDY",
+  "scope": "LIMITED_TEST_DEV_BENCHMARK",
+  "mode": "PAPER_EVIDENCE",
+  "files": {
+    "summary.json": {
+      "ExperimentID": "uav_08_failure_prediction",
+      "RunID": "final_paper_figures_20261206",
+      "status": "SEALED_LIMITED_STUDY",
+      "scope": "LIMITED_TEST_DEV_BENCHMARK",
+      "mode": "PAPER_EVIDENCE",
+      "images_per_condition": 1610,
+      "base_measured_cells": 4000,
+      "base_degradation_configurations": 200,
+      "base_detector_configurations": 20,
+      "base_image_evaluations": 6440000,
+      "new_measured_cells": 20,
+      "new_image_evaluations": 32200,
+      "primary_threshold_pct": 10,
+      "gap_scope": {
+        "COVERED": 3,
+        "GAP": 190,
+        "UNCERTAIN": 7
+      },
+      "new_configuration_prediction": [
+        {
+          "threshold": "3",
+          "n": "16",
+          "actual_PASS": "4",
+          "actual_FAIL": "10",
+          "actual_UNCERTAIN": "2",
+          "predicted_PASS": "3",
+          "correct": "15",
+          "accuracy": "0.9375",
+          "false_PASS": "0",
+          "PASS_precision": "1.0",
+          "PASS_recall": "0.75",
+          "scope": "DEVICE_SPECIFIC_COMPARISON"
+        },
+        {
+          "threshold": "5",
+          "n": "16",
+          "actual_PASS": "2",
+          "actual_FAIL": "14",
+          "actual_UNCERTAIN": "0",
+          "predicted_PASS": "4",
+          "correct": "14",
+          "accuracy": "0.875",
+          "false_PASS": "2",
+          "PASS_precision": "0.5",
+          "PASS_recall": "1.0",
+          "scope": "DEVICE_SPECIFIC_COMPARISON"
+        },
+        {
+          "threshold": "7",
+          "n": "16",
+          "actual_PASS": "0",
+          "actual_FAIL": "15",
+          "actual_UNCERTAIN": "1",
+          "predicted_PASS": "2",
+          "correct": "13",
+          "accuracy": "0.8125",
+          "false_PASS": "2",
+          "PASS_precision": "0.0",
+          "PASS_recall": "",
+          "scope": "DEVICE_SPECIFIC_COMPARISON"
+        },
+        {
+          "threshold": "10",
+          "n": "16",
+          "actual_PASS": "0",
+          "actual_FAIL": "16",
+          "actual_UNCERTAIN": "0",
+          "predicted_PASS": "0",
+          "correct": "14",
+          "accuracy": "0.875",
+          "false_PASS": "0",
+          "PASS_precision": "",
+          "PASS_recall": "",
+          "scope": "DEVICE_SPECIFIC_COMPARISON"
+        }
+      ],
+      "guided_augmentation": [
+        {
+          "P": "U05",
+          "strategy": "NoiseAug",
+          "control_tiny_pct": 6.132619230568934,
+          "guided_tiny_pct": 6.411592573356999,
+          "delta_pp": 0.2789733427880652,
+          "CI_low_pp": 0.0690276602959693,
+          "CI_high_pp": 0.5600069357625649
+        },
+        {
+          "P": "U06",
+          "strategy": "HazeAug",
+          "control_tiny_pct": 3.0675190455985364,
+          "guided_tiny_pct": 5.702239442209275,
+          "delta_pp": 2.634720396610738,
+          "CI_low_pp": 2.1431190851064845,
+          "CI_high_pp": 3.1547416921995737
+        }
+      ],
+      "ap_units": "percent",
+      "delta_ap_units": "percentage points",
+      "limitations": "Same previously used Test-dev images; mixed historical timing; no confirmed Gap closure."
+    }
+  }
+}

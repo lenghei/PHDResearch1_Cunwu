@@ -1,0 +1,3 @@
+model,features,leaf_count,cross_tree_constraints,valid_configurations,dead_features,training_projection,uvl_sha256,scope
+FM_P,36,25,5,46368,0,,e6eadd633d1c14e0d6bc425f5e54421d592d766c65a6e5f20c61bc34dd76fb5c,LOGICAL_MODEL_ONLY
+FM_D,45,34,4,635904,0,844.0,4022d674822b97dbbe3712646b9a0f970af95d175ae358e63582029bc107571a,LOGICAL_MODEL_ONLY

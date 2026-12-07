@@ -1,0 +1,4 @@
+﻿method,scope,n,MAE_pp,RMSE_pp,band_accuracy,point7_accuracy,point7_TP,point7_TN,point7_FP,point7_FN,point7_precision,point7_recall,point7_false_alarm,point7_balanced_accuracy,actual_lt1,lt1_recall
+frozen_RF,POST_HOC_DIAGNOSTIC_SAME_IMAGES,16,1.9126737795469042,2.9007393829078154,0.25,0.75,0,12,4,0,0.0,,0.25,,10,0.8
+blend,POST_HOC_DIAGNOSTIC_SAME_IMAGES,16,0.7433382048068204,1.1728648699771331,0.3125,1.0,0,16,0,0,,,0.0,,10,0.9
+family_HGB_7_screen,POST_HOC_DIAGNOSTIC_SAME_IMAGES,16,0.7930728273056872,1.0838318040349761,0.3125,1.0,0,16,0,0,,,0.0,,10,0.8

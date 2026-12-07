@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "verified_measured_matrix.csv": {
+      "RunID": "campaign_4000_complete_20261204T163459Z",
+      "sha256": "4328aa5d79adb53abb3057a12924c9c4b5f81a3d6d9530c8b35eda23274b88b4"
+    },
+    "GROUP_FOLDS.csv": {
+      "RunID": "final_prediction_20261206",
+      "sha256": "8d8608108ae8227c1b548d96cd9efe8e3f1e84eec0a80c020f3b2bec114ea83c"
+    },
+    "AP_PREDICTION_INTERVALS.csv": {
+      "RunID": "final_prediction_20261206",
+      "sha256": "11821f186879ca552b54df288f619f1e5808f89c3b996340924c57f79372f99e"
+    },
+    "FROZEN_PREDICTIONS.csv": {
+      "RunID": "final_prediction_20261206",
+      "sha256": "9fcb61211f71bbd5b744956ceb3fa9e9da34931110c65cab66c88eb711b949bd"
+    },
+    "FROZEN_UNSEEN_P_MANIFEST.csv": {
+      "RunID": "final_prediction_20261206",
+      "sha256": "0307da275d1be88735ff8df9878920cd5ff99ec43f02c376179684bd9e8148c0"
+    },
+    "INDEPENDENT_PREDICTION_VALIDATION.csv": {
+      "RunID": "validation20_8461_20261206T124142Z",
+      "sha256": "326afeedea2dae9e4f7394311d1a8175c67ab24d4d543a06b5491acb6792a75e"
+    }
+  },
+  "elapsed_seconds": 12.233999999705702,
+  "scope": "No new inference; no retraining of YOLO; only regression models",
+  "primary_original_threshold_pct": 10,
+  "author_focus_threshold_pct": 7,
+  "threshold_rule": "Measured joint oracle: 95% image CI low >= threshold and latency CI high <=100 ms; model point predictions never authorize PASS",
+  "generator_sha256": "64626e9fb13b8e88bc490925e495947f8136f4e6608460d1b585e8f4dbf3051b",
+  "public_inputs": {
+    "base_4000_summary.csv": "ecc46db94ad73cd02e6b77eef2ce07ea94ed4a0dc981e917ef1f1c52162ea9aa",
+    "matched_detector_effects.csv": "47bbff5e4cd0cd4a82c8ea815b69927a68cf3e01a0492ceea5ba6bb8a6a67139",
+    "matched_severity_summary.csv": "28298f27abec76be5b1102046696a98ea9c7ab44040be883e2dd1f124f86265a",
+    "prediction_feature_support.csv": "09d3fe9d8e15cb6638be1663601685d90b2b43d2a5d081b3f990cd21eb363a58",
+    "prediction_training_support.csv": "9f558b4129e7085f561bec89d51aeba7d24a3b2b566ccecc1459c27e113ec99e"
+  },
+  "figure_generator_sha256": "4d718d4daad6c87875d48f066c18f20362c280ae9ebd9570e3e6a719058c882d"
+}
