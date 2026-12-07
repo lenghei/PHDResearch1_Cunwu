@@ -32,7 +32,7 @@ def effect_summary(df,keys,vals,draws,draw_key="effect_id",prefix=""):
 def loadpool(out):
     pool=read(out/"ADMITTED_CONTRAST_POOL.csv");a=np.load(out/"BOOTSTRAP_DRAWS.npz");draw=a["draws"];assert list(a["metrics"])==[t[2] for t in METRICS]
     return pool,draw
-def main(out):
+def main(out,final=False):
     pool,draw=loadpool(out);dic=read(out/"P_SEVERITY_DICTIONARY.csv");leaves=[f for f in dic.leaf if f!="Normal"];valid={frozenset(k) for k in load(U8/"FMP_BDD_CATALOG.json")["catalog"]}
     mainpool=pool[pool.cohort=="BASE4000"];allmap={d:{fs(r.p_features):r for r in g.itertuples()} for d,g in pool.groupby("D")}
     maineffects=[];pairfx=[];efdraw={};idraw={};dom=[];levelrefs=[];adjacent=[];triple=[]
@@ -122,7 +122,7 @@ def main(out):
     if not triple:triple=[dict(D="",levels="",context="",P_combined="",interaction_pp="",ci_low_pp="",ci_high_pp="",status="NO_COMPLETE_MATCHED_8_CORNER_BLOCK")]
     save(triple,out/"P_COMBINED_SEVERITY_RESULTS.csv")
     print("Main contrasts",len(m)//len(METRICS),"Four-corner blocks",len(i)//len(METRICS),"levels",level.query("scope=='SUPPLEMENTED_D04'")[["leaf","matched_contexts"]].to_dict("records"),flush=True)
-    plan(out,allmap,valid,coverage,dic)
+    if not final:plan(out,allmap,valid,coverage,dic)
 def plan(out,allmap,valid,coverage,dic):
     # Design-only stage: maximize completion of preselected interaction contexts, no AP selection.
     current=set(allmap["D04"])
@@ -159,4 +159,4 @@ def plan(out,allmap,valid,coverage,dic):
     save(chosen if chosen else [dict(status="NO_ADDITIONS_ADMISSIBLE")],out/"MINIMAL_SUPPLEMENTAL_BLOCK_PLAN.csv")
     jsonout(out/"COVERAGE_DECISION.json",dict(candidate_new_P=len(rows),D=["D04"],projected_blocks=[dict(A=a,B=b,projected_contexts=n) for (a,b),n in counts.items()],basis="At least two existing exact corners; no AP-driven selection; frozen original P catalog; not independent validation; operational target five, not power guarantee",new_GPU=0,status="PROPOSAL_ONLY_NOT_EXECUTED"))
 if __name__=="__main__":
-    a=argparse.ArgumentParser();a.add_argument("--out",type=Path,required=True);main(a.parse_args().out)
+    a=argparse.ArgumentParser();a.add_argument("--out",type=Path,required=True);a.add_argument("--final",action="store_true");q=a.parse_args();main(q.out,q.final)

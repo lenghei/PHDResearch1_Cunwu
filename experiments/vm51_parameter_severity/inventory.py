@@ -54,7 +54,7 @@ def oracle(lo,hi,ll,lh,t,joint):
     if hi<t or joint and ll>100:return "FAIL"
     if lo>=t and (not joint or lh<=100):return "PASS"
     return "UNCERTAIN"
-def main(out):
+def main(out,supplement=False):
     start=time.monotonic();out.mkdir(parents=True,exist_ok=True)
     dic=dictionary();save(dic,out/"P_SEVERITY_DICTIONARY.csv")
     catalog=load(U8/"FMP_BDD_CATALOG.json");assert catalog["uvl_sha256"]==sha(FMP) and catalog["population"]==46368
@@ -75,6 +75,15 @@ def main(out):
     for folder,df,cohort in [(U8EXEC,old,"UAV08"),(U10EXEC,new,"UAV10")]:
         for r in df.itertuples():jobs.append((folder/"pairs"/r.cell_id,r.receipt_sha256,cohort))
     assert len(jobs)==4515
+    if supplement:
+        folder=out/"supplemental_execution"/"pairs"
+        jobs=[(p.parent,sha(p),"SUPPLEMENTAL_D04") for p in sorted(folder.glob("*/COMPLETE.json"))]
+        if not jobs:
+            print("No accepted supplemental receipts; original evidence preserved")
+            return
+        initial=read(out/"MASTER_EVIDENCE_INDEX.csv")
+        old_draws=np.load(out/"BOOTSTRAP_DRAWS.npz")["draws"]
+        assert len(initial)==4515 and len(old_draws)==4515
     ref=matrix.iloc[0]
     def one(job):
         path,h,cohort=job;rec=load(path/"COMPLETE.json");conf=load(path/"configuration.json");p=conf["pair"]
@@ -117,9 +126,16 @@ def main(out):
     rows=[];draws=[]
     with ThreadPoolExecutor(8) as pool:
         for i,(r,a) in enumerate(pool.map(one,jobs),1):
-            r["draw_row"]=i-1;rows.append(r);draws.append(a)
+            r["draw_row"]=i-1+(len(initial) if supplement else 0);rows.append(r);draws.append(a)
             if i%500==0:print("Receipt metadata and bootstrap identity",i,flush=True)
-    df=pd.DataFrame(rows);save(df,out/"MASTER_EVIDENCE_INDEX.csv");np.savez_compressed(out/"BOOTSTRAP_DRAWS.npz",draws=np.array(draws),metrics=[x[2] for x in METRICS])
+    df=pd.DataFrame(rows)
+    newdraw=np.array(draws)
+    if supplement:
+        df=pd.concat([initial,df],ignore_index=True);newdraw=np.concatenate([old_draws,newdraw],axis=0)
+    # Source ledger retains all receipt identities; primary-first normalized analytical key prevents duplicate use.
+    df["analysis_identity"]=[digest([r.canonical_P,r.p_recipe_sha256,r.checkpoint_sha256,r.d_features,str(r.render_seed),r.split]) for r in df.itertuples()]
+    df["exact_identity_role"]=np.where(df.duplicated("analysis_identity"),"ADDITIONAL_RECEIPT_NOT_INDEPENDENT","FIRST_SOURCE_IDENTITY")
+    save(df,out/"MASTER_EVIDENCE_INDEX.csv");np.savez_compressed(out/"BOOTSTRAP_DRAWS.npz",draws=newdraw,metrics=[x[2] for x in METRICS])
     primary=df[df.cohort=="BASE4000"]
     assert primary.valid_UVL.all() and primary.exact_current_recipe.all()
     static=df[df.cohort=="STATIC_D04"].copy()
@@ -129,13 +145,18 @@ def main(out):
     for k in ("batch","conf","nms_iou","max_det","class_scope","infer_px","precision","strategy","postprocessing"):
         static=static[static[k].astype(str).map(lambda x:float(x) if x.replace(".","",1).isdigit() else x)==(float(target[k]) if str(target[k]).replace(".","",1).isdigit() else target[k])]
     static=static[~static.canonical_P.isin(primary.canonical_P)].drop_duplicates("canonical_P");static["D"]="D04"
-    pool=pd.concat([primary,static],ignore_index=True)
+    new=df[df.cohort=="SUPPLEMENTAL_D04"].copy()
+    if len(new):
+        assert new.valid_UVL.all() and new.exact_current_recipe.all() and new.D.eq("D04").all()
+        assert set(new.canonical_P).isdisjoint(set(primary.canonical_P)|set(static.canonical_P))
+        assert new.bootstrap_index_content_sha256.eq(target.bootstrap_index_content_sha256).all() and new.image_ID_order_sha256.eq(target.image_ID_order_sha256).all()
+    pool=pd.concat([primary,static,new],ignore_index=True)
     assert not pool.duplicated(["canonical_P","D"]).any()
     save(pool,out/"ADMITTED_CONTRAST_POOL.csv")
     validity=df[["cohort","canonical_P","p_id","p_features","p_recipe_sha256","valid_UVL","exact_current_recipe"]].drop_duplicates()
     save(validity,out/"P_UVL_VALIDITY_AUDIT.csv");save(primary.drop_duplicates("canonical_P")[["P","p_id","canonical_P","p_features","recipe_json","p_recipe_sha256","render_seed","p_source"]],out/"PRIMARY_200P_MANIFEST.csv")
     save(primary.drop_duplicates("D")[["D","d_id","model","checkpoint_sha256","d_features","train_px","infer_px","precision","strategy","postprocessing","preprocessing","tta","backend"]],out/"PRIMARY_20D_MANIFEST.csv")
-    jsonout(out/"INVENTORY_ACCEPTANCE.json",dict(raw_receipts=len(df),primary=len(primary),P=primary.canonical_P.nunique(),D=primary.D.nunique(),static_extra_D04=len(static),independent=len(df[df.cohort.isin(["UAV08","UAV10"])]),bootstrap_content_id_count=primary.bootstrap_index_content_sha256.nunique(),image_ID_order_count=primary.image_ID_order_sha256.nunique(),model_eligible="BASE4000 only; held-out and post-training never fit",p_uvl_sha=sha(FMP),d_uvl_sha=sha(ROOT/"main/experiments/uav_03_fmd_static_gap/fm_d.uvl"),elapsed_s=time.monotonic()-start))
+    jsonout(out/"INVENTORY_ACCEPTANCE.json",dict(raw_receipts=len(df),primary=len(primary),P=primary.canonical_P.nunique(),D=primary.D.nunique(),static_extra_D04=len(static),supplemental_D04=len(new),independent=len(df[df.cohort.isin(["UAV08","UAV10"])]),bootstrap_content_id_count=primary.bootstrap_index_content_sha256.nunique(),image_ID_order_count=primary.image_ID_order_sha256.nunique(),model_eligible="BASE4000 only; held-out and post-training never fit",p_uvl_sha=sha(FMP),d_uvl_sha=sha(ROOT/"main/experiments/uav_03_fmd_static_gap/fm_d.uvl"),elapsed_s=time.monotonic()-start))
     print(load(out/"INVENTORY_ACCEPTANCE.json"),flush=True)
 if __name__=="__main__":
-    a=argparse.ArgumentParser();a.add_argument("--out",type=Path,required=True);main(a.parse_args().out)
+    a=argparse.ArgumentParser();a.add_argument("--out",type=Path,required=True);a.add_argument("--supplement",action="store_true");q=a.parse_args();main(q.out,q.supplement)
