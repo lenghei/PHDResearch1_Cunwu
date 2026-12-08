@@ -1,0 +1,4 @@
+﻿A,B,after_contexts,coverage,before_contexts,additional_contexts,pair,pair_key,mean,CI_low,CI_high,P_contexts,target5_reached
+Gauss_s15,JPEG_q25,3,INSUFFICIENT,2,1,Gauss_s15 × JPEG_q25,Gauss_s15|JPEG_q25,0.906124744154966,0.5877809762954712,1.270070630311966,3,False
+Motion_k21,Haze_dense,3,INSUFFICIENT,1,2,Motion_k21 × Haze_dense,Haze_dense|Motion_k21,5.278003783440426,4.841653752326965,5.986792516708374,3,False
+Underexposed_strong,Shot_low,4,INSUFFICIENT,2,2,Underexposed_strong × Shot_low,Shot_low|Underexposed_strong,0.2626820542511734,0.0369813529774546,0.5638467356562615,4,False

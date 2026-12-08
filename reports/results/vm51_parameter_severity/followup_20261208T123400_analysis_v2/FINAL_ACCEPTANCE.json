@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETED_WITH_LIMITATIONS",
+  "parent_run": "final_severity_20261208",
+  "source_followup_run": "followup_20261208T123400",
+  "analysis_revision": "V2_CANONICAL_UNORDERED_PAIR_JOIN",
+  "followup_P": 10,
+  "followup_images": 16100,
+  "followup_GPU_wall_s": 1454.1421873001382,
+  "peak_C": 79,
+  "stop_reason": null,
+  "cumulative_P": 40,
+  "cumulative_GPU_wall_s": 4650.6605834001675,
+  "remaining_P": 0,
+  "original_GPU_cap_s": 28800,
+  "original_project_deadline": "2026-12-09T17:31:01.909878+00:00",
+  "sealed_utc": "2026-12-08T05:06:53.376231+00:00",
+  "new_training_epochs": 0,
+  "original_matrix_rerun": 0,
+  "project_scope": "D04 only; 20D Gap unchanged",
+  "target5_reached": 5,
+  "figures": 4
+}

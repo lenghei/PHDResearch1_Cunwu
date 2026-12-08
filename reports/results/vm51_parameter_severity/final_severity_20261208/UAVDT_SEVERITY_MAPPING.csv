@@ -1,0 +1,13 @@
+﻿split,condition,frames,sequences,mappable_family,numeric_level,admission
+train,daylight,14679,17,Illumination (not necessarily Normal),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+train,fog,2998,5,Atmosphere (not calibrated beta),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+train,high alt,352,1,Altitude (not pixel-scale mapping),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+train,low alt,7657,10,Altitude (not pixel-scale mapping),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+train,medium alt,16134,19,Altitude (not pixel-scale mapping),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+train,night,6466,8,Illumination (not calibrated gain/bias),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+test,daylight,9376,12,Illumination (not necessarily Normal),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+test,fog,2181,3,Atmosphere (not calibrated beta),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+test,high alt,1680,2,Altitude (not pixel-scale mapping),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+test,low alt,6987,8,Altitude (not pixel-scale mapping),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+test,medium alt,7925,10,Altitude (not pixel-scale mapping),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH
+test,night,5035,5,Illumination (not calibrated gain/bias),UNAVAILABLE,BLOCKED_NATIVE10_MISMATCH

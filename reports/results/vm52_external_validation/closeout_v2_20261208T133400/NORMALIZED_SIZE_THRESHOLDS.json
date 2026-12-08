@@ -1,0 +1,18 @@
+{
+  "source": "VisDrone2019-DET-val (development only), valid GT car/truck/bus score=1; normalized box area quartiles; not native Tiny/Small bins",
+  "archive_sha256": "abeea063037e5d20398837deb11084e652402a34ddf4f207bdf541a6f2a35ef9",
+  "images": 548,
+  "objects": 15065,
+  "counts": {
+    "4": 14064,
+    "6": 750,
+    "9": 251
+  },
+  "quartiles": [
+    0.0004017685505574779,
+    0.0010784313725490195,
+    0.002768166089965398
+  ],
+  "rule": "Q1 <= q25, Q2 <= q50, Q3 <= q75, Q4 > q75; raw GT bbox area divided by original image area",
+  "frozen_before_UAVDT_inference": true
+}

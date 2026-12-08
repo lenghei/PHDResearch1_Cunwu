@@ -1,0 +1,21 @@
+﻿sequence,official_frames,local_frames,official_gt_boxes,official_ignore_rectangles,weather,altitude,views,split,local_train_overlap,ignore_applied
+M0203,1007,1007,5619,209,night,low alt,bird view,OFFICIAL_DET_TEST,False,True
+M0205,646,646,5458,94,night,low alt,side view,OFFICIAL_DET_TEST,False,True
+M0208,265,265,790,265,daylight,medium alt,front view,OFFICIAL_DET_TEST,False,True
+M0209,1576,1576,18226,0,daylight,low alt,front view|side view,OFFICIAL_DET_TEST,False,False
+M0403,514,514,31403,728,daylight,medium alt,front view|side view,OFFICIAL_DET_TEST,False,True
+M0601,372,372,10423,274,daylight,high alt,front view|side view,OFFICIAL_DET_TEST,False,True
+M0602,480,480,18728,914,daylight,medium alt,front view,OFFICIAL_DET_TEST,False,True
+M0606,1374,1374,17754,7257,daylight,medium alt,front view|side view,OFFICIAL_DET_TEST,False,True
+M0701,1308,1308,94043,3544,fog,high alt,bird view,OFFICIAL_DET_TEST,False,True
+M0801,298,298,4147,0,daylight,low alt,bird view,OFFICIAL_DET_TEST,False,False
+M0802,1101,1101,32074,4217,daylight,low alt,side view,OFFICIAL_DET_TEST,False,True
+M1001,1859,1859,22633,9335,night,medium alt,front view,OFFICIAL_DET_TEST,False,True
+M1004,269,269,4979,637,fog,medium alt,front view,OFFICIAL_DET_TEST,False,True
+M1007,659,659,4680,1391,night,medium alt,front view,OFFICIAL_DET_TEST,False,True
+M1009,604,604,10466,1028,fog,medium alt,bird view,OFFICIAL_DET_TEST,False,True
+M1101,864,864,7891,1817,night,low alt,front view|side view,OFFICIAL_DET_TEST,False,True
+M1301,1182,1182,39280,3088,daylight,medium alt,front view,OFFICIAL_DET_TEST,False,True
+M1302,719,719,20838,2060,daylight,medium alt,side view,OFFICIAL_DET_TEST,False,True
+M1303,445,445,10879,912,daylight,low alt,side view,OFFICIAL_DET_TEST,False,True
+M1401,1050,1050,15573,3220,daylight,low alt,front view,OFFICIAL_DET_TEST,False,True

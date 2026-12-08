@@ -1,0 +1,13 @@
+﻿model,estimator,target,threshold,n,accuracy,balanced_accuracy,macro_f1,PASS_precision,PASS_recall,FAIL_recall,actual_PASS,actual_FAIL,actual_UNCERTAIN,false_PASS,predicted_PASS,MAE_pp,RMSE_pp,interval_coverage,group_simultaneous_coverage,interval_width_pp,Brier_below_1,Brier_below_3,Brier_below_5,Brier_below_7,Brier_below_10,cohort,P,scope
+M0,RF,Tiny_AP,,4000.0,,,,,,,,,,,,0.8016305210402812,1.5527115683031163,0.95025,0.88,5.034832024124726,0.1281271639638812,0.0821483196181045,0.0581143495762369,0.0214980434117886,0.0048172876346165,PRIMARY_4000_GROUP_CV,,
+M1,RF,Tiny_AP,,4000.0,,,,,,,,,,,,0.5326618677285119,1.0835818854563135,0.934,0.885,3.4421161086635417,0.1028300894130966,0.0358229100531376,0.0390174682305531,0.0194805576886963,0.0042721568324865,PRIMARY_4000_GROUP_CV,,
+M2,RF,Tiny_AP,,4000.0,,,,,,,,,,,,0.5176346177463371,1.0747618694144712,0.94675,0.89,3.327247729626949,0.1009392672041531,0.0329224695181833,0.042380196287127,0.0195932845364501,0.0044988212097602,PRIMARY_4000_GROUP_CV,,
+M0,RF,Tiny_AP,,,,,,,,,,,,,,1.3345421078218929,1.9059863986608567,1.0,,11.589281092121569,,,,,,FIRST_30,30.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+M1,RF,Tiny_AP,,,,,,,,,,,,,,1.1132970311603043,1.534480301657988,0.8333333333333334,,3.752482962339429,,,,,,FIRST_30,30.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+M2,RF,Tiny_AP,,,,,,,,,,,,,,1.0276356962939537,1.3348085819399695,0.8,,3.663886493781325,,,,,,FIRST_30,30.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+M0,RF,Tiny_AP,,,,,,,,,,,,,,3.503347186592631,5.118680865260049,0.7,,10.577995738361754,,,,,,FOLLOWUP_10,10.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+M1,RF,Tiny_AP,,,,,,,,,,,,,,2.3879667155731497,3.0815987930787183,0.4,,3.890375495760167,,,,,,FOLLOWUP_10,10.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+M2,RF,Tiny_AP,,,,,,,,,,,,,,2.1940181948396167,2.963005194401426,0.7,,3.663246298931667,,,,,,FOLLOWUP_10,10.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+M0,RF,Tiny_AP,,,,,,,,,,,,,,1.8767433775145768,3.045457529502748,0.925,,11.336459753681616,,,,,,CUMULATIVE_40,40.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+M1,RF,Tiny_AP,,,,,,,,,,,,,,1.4319644522635158,2.0347076270335123,0.725,,3.786956095694613,,,,,,CUMULATIVE_40,40.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+M2,RF,Tiny_AP,,,,,,,,,,,,,,1.3192313209303692,1.879131556950684,0.775,,3.66372644506891,,,,,,CUMULATIVE_40,40.0,Coverage-selected P; same Test-dev images; no refit; not an independent random test

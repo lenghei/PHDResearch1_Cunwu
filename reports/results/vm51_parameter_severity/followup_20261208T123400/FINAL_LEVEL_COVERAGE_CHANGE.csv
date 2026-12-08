@@ -1,0 +1,26 @@
+﻿leaf,after_contexts,coverage,factor,severity_label,uvl_attributes,before_contexts,additional_contexts
+Normal,0,REFERENCE,Illumination,reference,"{""bias"": 0, ""gain"": 1.0}",0,0
+Overexposed_mild,14,PREFERRED,Illumination,mild_over,"{""bias"": 30, ""gain"": 1.15}",14,0
+Overexposed_strong,1,INSUFFICIENT,Illumination,strong_over,"{""bias"": 80, ""gain"": 1.3}",1,0
+Underexposed_mild,13,PREFERRED,Illumination,mild_under,"{""bias"": -20, ""gain"": 0.9}",13,0
+Underexposed_strong,9,PREFERRED,Illumination,strong_under,"{""bias"": -50, ""gain"": 0.8}",4,5
+LowLight,1,INSUFFICIENT,Illumination,low_light,"{""bias"": -20, ""gain"": 0.4}",1,0
+Motion_k7,10,PREFERRED,MotionBlur,mild,"{""kernel"": 7}",10,0
+Motion_k15,4,INSUFFICIENT,MotionBlur,moderate,"{""kernel"": 15}",4,0
+Motion_k21,8,PREFERRED,MotionBlur,severe,"{""kernel"": 21}",3,5
+Defocus_r3,21,PREFERRED,Defocus,lower,"{""radius"": 3}",19,2
+Defocus_r6,1,INSUFFICIENT,Defocus,higher,"{""radius"": 6}",1,0
+Gauss_s5,10,PREFERRED,GaussianNoise,mild,"{""sigma"": 5.5}",10,0
+Gauss_s15,17,PREFERRED,GaussianNoise,moderate,"{""sigma"": 15}",16,1
+Gauss_s30,2,INSUFFICIENT,GaussianNoise,severe,"{""sigma"": 30}",2,0
+Shot_low,9,PREFERRED,ShotNoise,lower,"{""photons"": 100}",5,4
+Shot_high,1,INSUFFICIENT,ShotNoise,higher,"{""photons"": 20}",1,0
+JPEG_q75,23,PREFERRED,JPEG,mild,"{""quality"": 75}",23,0
+JPEG_q50,7,EXPLORATORY,JPEG,moderate,"{""quality"": 50}",7,0
+JPEG_q25,7,EXPLORATORY,JPEG,severe,"{""quality"": 25}",5,2
+Haze_light,10,PREFERRED,Haze,lower,"{""beta"": 0.5}",10,0
+Haze_dense,8,PREFERRED,Haze,higher,"{""beta"": 1.5}",3,5
+Rain,4,INSUFFICIENT,Rain,present_only,"{""streaks"": 200}",4,0
+Downscale_x1_5,15,PREFERRED,Downscale,lower,"{""factor"": 1.5}",15,0
+Downscale_x2,7,EXPLORATORY,Downscale,higher,"{""factor"": 2.0}",7,0
+RollingShutter,1,INSUFFICIENT,RollingShutter,present_only,{},1,0

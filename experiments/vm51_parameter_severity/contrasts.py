@@ -59,7 +59,7 @@ def main(out,final=False):
                     y=[draw[int(x.draw_row),mi] for x in (z,ra,rb,r)]
                     eid=f"{D}/{r.canonical_P}/{a}/{b}/{metric}";i=y[3]-y[1]-y[2]+y[0];idraw[eid]=i;lo,hi=ci(i)
                     worse="A" if ya<yb else "B" if yb<ya else "TIE";d=y[3]-np.minimum(y[1],y[2]);dl,dh=ci(d)
-                    inter="SYNERGISTIC" if hi<0 else "SUB_ADDITIVE" if lo>0 else "APPROX_ADDITIVE_WITHIN_0.5PP" if lo>=-EPS and hi<=EPS else "UNCERTAIN"
+                    inter="APPROX_ADDITIVE_WITHIN_0.5PP" if lo>=-EPS and hi<=EPS else "SYNERGISTIC" if hi<0 else "SUB_ADDITIVE" if lo>0 else "UNCERTAIN"
                     floor=("FLOOR_NEAR_ZERO" if min(ya,yb)<=.1 and yab<=.1 else "NOT_FLOOR")
                     dominance="WORSE_SINGLE_DOMINATES_WITHIN_0.5PP" if dl>=-EPS and dh<=EPS and max(ya,yb)-min(ya,yb)>EPS else "ADDITIONAL_LOSS" if dh<0 else "COMPENSATION" if dl>0 else "UNCERTAIN"
                     pairfx.append(dict(effect_id=eid,A=a,B=b,pair=pair,D=D,context=context,P0=z.P,PA=ra.P,PB=rb.P,PAB=r.P,P_members=pids,metric=metric,AP0_pct=y0,APA_pct=ya,APB_pct=yb,APAB_pct=yab,interaction_pp=yab-ya-yb+y0,ci_low_pp=lo,ci_high_pp=hi,dominance_pp=yab-min(ya,yb),dominance_ci_low_pp=dl,dominance_ci_high_pp=dh,worse_single= a if worse=="A" else b if worse=="B" else worse,interaction_class=inter,dominance_class=dominance,floor_flag=floor,same_runtime_device=same_runtime(z,ra,rb,r),source_receipts=";".join(x.source_receipt_sha256 for x in (z,ra,rb,r))))

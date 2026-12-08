@@ -1,0 +1,49 @@
+﻿model,estimator,fold,fit_P,calibration_P,test_P,calibration_radius_pp,coverage_target,scope,cohort,P,MAE_pp,RMSE_pp,interval_coverage,interval_width_pp,target,threshold,calibration_role
+M0,Ridge,1.0,128.0,32.0,40.0,2.8820551256405302,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,RF,1.0,128.0,32.0,40.0,5.319598512793638,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,Ridge,2.0,128.0,32.0,40.0,2.850446544452548,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,RF,2.0,128.0,32.0,40.0,2.5275076776154,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,Ridge,3.0,128.0,32.0,40.0,3.436162462597398,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,RF,3.0,128.0,32.0,40.0,2.9197922972007824,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,Ridge,4.0,128.0,32.0,40.0,3.2706260448482283,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,RF,4.0,128.0,32.0,40.0,4.61524569752502,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,Ridge,5.0,128.0,32.0,40.0,2.525476847451865,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,RF,5.0,128.0,32.0,40.0,4.207567801793869,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,Ridge,1.0,128.0,32.0,40.0,2.873712303071896,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,RF,1.0,128.0,32.0,40.0,2.990453717279072,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,Ridge,2.0,128.0,32.0,40.0,2.8631339838104584,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,RF,2.0,128.0,32.0,40.0,1.810137402464532,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,Ridge,3.0,128.0,32.0,40.0,3.4552204021087016,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,RF,3.0,128.0,32.0,40.0,2.9760892002755988,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,Ridge,4.0,128.0,32.0,40.0,3.284833297558312,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,RF,4.0,128.0,32.0,40.0,3.698741432868588,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,Ridge,5.0,128.0,32.0,40.0,2.5268326797573035,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M1,RF,5.0,128.0,32.0,40.0,1.8873831532832908,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,Ridge,1.0,128.0,32.0,40.0,3.0512876686997448,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,RF,1.0,128.0,32.0,40.0,2.6082082303703435,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,Ridge,2.0,128.0,32.0,40.0,3.064762951404451,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,RF,2.0,128.0,32.0,40.0,1.7708145721921893,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,Ridge,3.0,128.0,32.0,40.0,3.914542810159966,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,RF,3.0,128.0,32.0,40.0,2.6604259605241225,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,Ridge,4.0,128.0,32.0,40.0,3.9672438805396752,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,RF,4.0,128.0,32.0,40.0,3.679571913648126,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,Ridge,5.0,128.0,32.0,40.0,2.058406264642902,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M2,RF,5.0,128.0,32.0,40.0,2.214781368128875,0.9,"Finite-sample group max split conformal; assumes exchangeable P groups, purposeful sample limits guarantee",PRIMARY_CV_CALIBRATION,,,,,,,,
+M0,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FIRST_30,30.0,1.3345421078218929,1.9059863986608567,1.0,11.589281092121569,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M0,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FIRST_30,30.0,1.6504436483213338,2.202744332392136,1.0,9.035038779677231,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M1,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FIRST_30,30.0,1.1132970311603043,1.534480301657988,0.8333333333333334,3.752482962339429,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M1,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FIRST_30,30.0,1.6418369830827677,2.195468321459132,1.0,9.022324925811684,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M2,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FIRST_30,30.0,1.0276356962939537,1.3348085819399695,0.8,3.663886493781325,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M2,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FIRST_30,30.0,1.7062490866864346,2.043692396531038,1.0,7.713449644489472,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M0,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FOLLOWUP_10,10.0,3.503347186592631,5.118680865260049,0.7,10.577995738361754,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M0,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FOLLOWUP_10,10.0,1.8840907810584409,2.146915188367189,1.0,8.155636767538029,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M1,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FOLLOWUP_10,10.0,2.3879667155731497,3.0815987930787183,0.4,3.890375495760167,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M1,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FOLLOWUP_10,10.0,1.8821736568642808,2.146318426965771,1.0,8.143982956776972,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M2,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FOLLOWUP_10,10.0,2.1940181948396167,2.963005194401426,0.7,3.663246298931667,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M2,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,FOLLOWUP_10,10.0,2.309987234836881,2.503057773837624,1.0,6.8666819816540805,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M0,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,CUMULATIVE_40,40.0,1.8767433775145768,3.045457529502748,0.925,11.336459753681616,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M0,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,CUMULATIVE_40,40.0,1.7088554315056108,2.188920544908995,1.0,8.81518827664243,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M1,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,CUMULATIVE_40,40.0,1.4319644522635158,2.0347076270335123,0.725,3.786956095694613,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M1,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,CUMULATIVE_40,40.0,1.7019211515281465,2.1832845807134578,1.0,8.802739433553006,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M2,RF,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,CUMULATIVE_40,40.0,1.3192313209303692,1.879131556950684,0.775,3.66372644506891,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION
+M2,Ridge,,,,,,,Coverage-selected P; same Test-dev images; no refit; not an independent random test,CUMULATIVE_40,40.0,1.8571836237240464,2.167679292128179,1.0,7.501757728780626,Tiny_AP,,OUTCOME_ONLY_NOT_CALIBRATION

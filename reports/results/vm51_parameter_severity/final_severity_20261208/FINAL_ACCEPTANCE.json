@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE_WITH_SCIENTIFIC_LIMITATIONS",
+  "run": "final_severity_20261208",
+  "started_utc": "2026-12-07T17:31:01.909878+00:00",
+  "sealed_utc": "2026-12-07T18:40:01.121020+00:00",
+  "elapsed_hours": 1.1497808727777779,
+  "hard_limit_hours": 48,
+  "primary_pairs": 4000,
+  "old_independent_pairs_preserved": 80,
+  "new_training_epochs": 0,
+  "additional_P": 30,
+  "additional_D": 1,
+  "new_P_D_cells": 30,
+  "new_image_evaluations": 48300,
+  "supervisor_gpu_wall_seconds": 3196.5183961000293,
+  "peak_temp_C": 86,
+  "stop_reason": null,
+  "GPU_limit_seconds": 28800,
+  "no_retry": true,
+  "original_threshold_pct": 10,
+  "sensitivity_pct": [
+    3,
+    5,
+    7
+  ],
+  "figures": 11,
+  "figure_files": 33,
+  "UAVDT": "BLOCKED",
+  "git_HEAD": "1c8f0e9c48a86bd2a140abf1496687301a5bc8fd",
+  "git_push": false
+}

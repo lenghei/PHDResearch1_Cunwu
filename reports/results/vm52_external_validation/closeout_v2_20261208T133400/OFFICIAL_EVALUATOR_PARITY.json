@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "official_FRCNN_archived_AP_pct": 22.316355666808445,
+  "python_equivalent_AP_pct": 22.316355666808445,
+  "absolute_difference_pp": 0.0,
+  "precision_curve_max_abs_diff": 0.0,
+  "recall_curve_max_abs_diff": 0.0,
+  "detections": 417036,
+  "GT": 375884,
+  "seq": 20,
+  "images": 16592,
+  "match_IoU": 0.7,
+  "ignore_policy": "strict whole-detection containment of frame-specific original ignore rectangles, as official overall MATLAB; matching ordinary continuous XYWH IoU, confidence rank, no +1",
+  "official_files_sha256": "1e565da8c2a035bf1e56b1322de76c74b73702ea3b0f918f45debf69c2b26799"
+}

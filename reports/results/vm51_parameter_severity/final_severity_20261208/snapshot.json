@@ -1,0 +1,14 @@
+{
+  "ExperimentID": "vm51_parameter_severity",
+  "RunID": "final_severity_20261208",
+  "status": "COMPLETE_WITH_SCIENTIFIC_LIMITATIONS",
+  "files": {
+    "summary.json": {
+      "images_per_condition": 1610,
+      "primary_pairs": 4000,
+      "new_cells": 30,
+      "new_image_evaluations": 48300,
+      "new_training_epochs": 0
+    }
+  }
+}

@@ -1,0 +1,19 @@
+﻿cohort,model,estimator,P,MAE_pp,RMSE_pp,interval_coverage,interval_width_pp,scope
+FIRST_30,M0,RF,30,1.3345421078218929,1.9059863986608572,1.0,11.589281092121569,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FIRST_30,M0,Ridge,30,1.6504436483213338,2.202744332392136,1.0,9.035038779677231,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FIRST_30,M1,RF,30,1.1132970311603043,1.534480301657988,0.8333333333333334,3.752482962339429,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FIRST_30,M1,Ridge,30,1.6418369830827675,2.1954683214591317,1.0,9.022324925811683,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FIRST_30,M2,RF,30,1.0276356962939535,1.3348085819399695,0.8,3.6638864937813245,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FIRST_30,M2,Ridge,30,1.7062490866864346,2.043692396531038,1.0,7.713449644489472,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FOLLOWUP_10,M0,RF,10,3.503347186592631,5.118680865260049,0.7,10.577995738361754,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FOLLOWUP_10,M0,Ridge,10,1.8840907810584409,2.146915188367189,1.0,8.155636767538029,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FOLLOWUP_10,M1,RF,10,2.3879667155731497,3.0815987930787183,0.4,3.890375495760167,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FOLLOWUP_10,M1,Ridge,10,1.8821736568642806,2.146318426965771,1.0,8.143982956776972,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FOLLOWUP_10,M2,RF,10,2.1940181948396167,2.963005194401426,0.7,3.663246298931667,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+FOLLOWUP_10,M2,Ridge,10,2.309987234836881,2.503057773837624,1.0,6.8666819816540805,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+CUMULATIVE_40,M0,RF,40,1.8767433775145772,3.0454575295027477,0.925,11.336459753681615,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+CUMULATIVE_40,M0,Ridge,40,1.7088554315056108,2.188920544908995,1.0,8.81518827664243,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+CUMULATIVE_40,M1,RF,40,1.4319644522635158,2.0347076270335123,0.725,3.786956095694613,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+CUMULATIVE_40,M1,Ridge,40,1.7019211515281463,2.1832845807134578,1.0,8.802739433553006,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+CUMULATIVE_40,M2,RF,40,1.3192313209303692,1.8791315569506841,0.775,3.66372644506891,Coverage-selected P; same Test-dev images; no refit; not an independent random test
+CUMULATIVE_40,M2,Ridge,40,1.8571836237240462,2.167679292128179,1.0,7.5017577287806265,Coverage-selected P; same Test-dev images; no refit; not an independent random test

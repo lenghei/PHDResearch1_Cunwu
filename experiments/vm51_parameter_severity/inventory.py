@@ -54,7 +54,7 @@ def oracle(lo,hi,ll,lh,t,joint):
     if hi<t or joint and ll>100:return "FAIL"
     if lo>=t and (not joint or lh<=100):return "PASS"
     return "UNCERTAIN"
-def main(out,supplement=False):
+def main(out,supplement=False,execution_source=None):
     start=time.monotonic();out.mkdir(parents=True,exist_ok=True)
     dic=dictionary();save(dic,out/"P_SEVERITY_DICTIONARY.csv")
     catalog=load(U8/"FMP_BDD_CATALOG.json");assert catalog["uvl_sha256"]==sha(FMP) and catalog["population"]==46368
@@ -76,7 +76,7 @@ def main(out,supplement=False):
         for r in df.itertuples():jobs.append((folder/"pairs"/r.cell_id,r.receipt_sha256,cohort))
     assert len(jobs)==4515
     if supplement:
-        folder=out/"supplemental_execution"/"pairs"
+        folder=(execution_source or out/"supplemental_execution")/"pairs"
         jobs=[(p.parent,sha(p),"SUPPLEMENTAL_D04") for p in sorted(folder.glob("*/COMPLETE.json"))]
         if not jobs:
             print("No accepted supplemental receipts; original evidence preserved")
@@ -91,7 +91,7 @@ def main(out,supplement=False):
         dataset=conf.get("dataset_sha256",p.get("dataset_sha256"))
         members=conf.get("members_sha256",p.get("test_dev_members_sha256",p.get("member_sha256")))
         assert dataset==ref.dataset_sha256 and members==ref.test_dev_members_sha256,(path,dataset,members)
-        for q in ("configuration.json","bootstrap.json","bootstrap_indices.npy.gz","metrics.json","timing.json"):
+        for q in (tuple(rec["sha256"]) if cohort=="SUPPLEMENTAL_D04" else ("configuration.json","bootstrap.json","bootstrap_indices.npy.gz","metrics.json","timing.json")):
             assert sha(path/q)==rec["sha256"][q],(path,q)
         m=load(path/"metrics.json");b=load(path/"bootstrap.json");t=load(path/"timing.json")
         assert b["samples"]==200 and len(b["image_ids"])==1610 and b["draws"]["image_ids"]==b["image_ids"]
@@ -159,4 +159,4 @@ def main(out,supplement=False):
     jsonout(out/"INVENTORY_ACCEPTANCE.json",dict(raw_receipts=len(df),primary=len(primary),P=primary.canonical_P.nunique(),D=primary.D.nunique(),static_extra_D04=len(static),supplemental_D04=len(new),independent=len(df[df.cohort.isin(["UAV08","UAV10"])]),bootstrap_content_id_count=primary.bootstrap_index_content_sha256.nunique(),image_ID_order_count=primary.image_ID_order_sha256.nunique(),model_eligible="BASE4000 only; held-out and post-training never fit",p_uvl_sha=sha(FMP),d_uvl_sha=sha(ROOT/"main/experiments/uav_03_fmd_static_gap/fm_d.uvl"),elapsed_s=time.monotonic()-start))
     print(load(out/"INVENTORY_ACCEPTANCE.json"),flush=True)
 if __name__=="__main__":
-    a=argparse.ArgumentParser();a.add_argument("--out",type=Path,required=True);a.add_argument("--supplement",action="store_true");q=a.parse_args();main(q.out,q.supplement)
+    a=argparse.ArgumentParser();a.add_argument("--out",type=Path,required=True);a.add_argument("--supplement",action="store_true");a.add_argument("--execution-source",type=Path);q=a.parse_args();main(q.out,q.supplement,q.execution_source)

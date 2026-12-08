@@ -1,0 +1,7 @@
+﻿model,estimator,P,MAE_pp,RMSE_pp,interval_coverage,interval_width_pp,scope
+M0,RF,30,1.3345421078218929,1.9059863986608572,1.0,11.589281092121569,"Coverage-selected D04 supplement, not random independent-image validation; predictions frozen without outcome access"
+M0,Ridge,30,1.6504436483213338,2.202744332392136,1.0,9.035038779677231,"Coverage-selected D04 supplement, not random independent-image validation; predictions frozen without outcome access"
+M1,RF,30,1.1132970311603043,1.534480301657988,0.8333333333333334,3.752482962339429,"Coverage-selected D04 supplement, not random independent-image validation; predictions frozen without outcome access"
+M1,Ridge,30,1.641836983082768,2.1954683214591317,1.0,9.022324925811683,"Coverage-selected D04 supplement, not random independent-image validation; predictions frozen without outcome access"
+M2,RF,30,1.0276356962939535,1.3348085819399695,0.8,3.6638864937813245,"Coverage-selected D04 supplement, not random independent-image validation; predictions frozen without outcome access"
+M2,Ridge,30,1.7062490866864346,2.043692396531038,1.0,7.713449644489472,"Coverage-selected D04 supplement, not random independent-image validation; predictions frozen without outcome access"

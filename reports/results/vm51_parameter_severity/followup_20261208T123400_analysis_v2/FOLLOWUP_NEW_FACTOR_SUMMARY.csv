@@ -1,0 +1,8 @@
+﻿leaf,added_contexts,mean_delta_pp,ci_low_pp,ci_high_pp,scope
+Defocus_r3,2,-4.309315123258283,-5.076503658294678,-3.842126172780991,Newly completed exact D04 removal/addition contrasts only; conditional image CI
+Gauss_s15,1,-1.6359920516092472,-1.9830014824867248,-1.1590852051973342,Newly completed exact D04 removal/addition contrasts only; conditional image CI
+Haze_dense,5,-2.894194119108325,-3.267675447463989,-2.5921168684959413,Newly completed exact D04 removal/addition contrasts only; conditional image CI
+JPEG_q25,2,-0.5373862630140674,-0.7513295948505402,-0.3266709759831428,Newly completed exact D04 removal/addition contrasts only; conditional image CI
+Motion_k21,5,-4.151991239297556,-4.75678243637085,-3.785184210538864,Newly completed exact D04 removal/addition contrasts only; conditional image CI
+Shot_low,4,-3.3235357727051054,-3.928313308954239,-3.0138035774230953,Newly completed exact D04 removal/addition contrasts only; conditional image CI
+Underexposed_strong,5,0.1129377031296169,0.04651483576744795,0.18458824306726457,Newly completed exact D04 removal/addition contrasts only; conditional image CI

@@ -38,8 +38,11 @@ def main(out):
         if q.ci_low_pp<=0:continue
         recs.append(dict(P=q.P,D=q.D,p_features=q.p_features,seed=q.seed,leaf=q.leaf,target=q.strategy,measured_tiny_gain_pp=q.delta_pp,CI_low_pp=q.ci_low_pp,CI_high_pp=q.ci_high_pp,original_state10=q.state_10_before,after_state10=q.state_10_after,evidence="Measured matched benefit on exact tested P only; dominant factor not established by augmentation alone",recommendation="CANDIDATE_VALIDATE_NOT_DEPLOY"))
     unknown=read(U10/"FINAL_UNKNOWN_P_AUGMENTATION.csv")
+    old_hold=read(U8EXEC/"FINAL_20_CELL_RESULTS.csv")
     for q in unknown[(unknown.area=="tiny")&(unknown.threshold==10)].itertuples():
-        recs.append(dict(P=q.P,D="D02 training intervention",p_features="See prior frozen UAV08 hypothesis",seed="42",leaf="See frozen P",target=q.strategy,measured_tiny_gain_pp=q.delta_pp,CI_low_pp=q.ci_low_pp,CI_high_pp=q.ci_high_pp,original_state10=q.before_state,after_state10=q.after_state,evidence="Configuration holdout; same Test-dev images",recommendation="CANDIDATE_VALIDATE_NOT_DEPLOY"))
+        feat=old_hold[old_hold.validation_P==q.P].p_features.iloc[0]
+        matched_leaves="|".join(x for x in sorted(fs(feat)) if x!="Normal" and d.loc[x,"factor"] in FAMILY[q.strategy])
+        recs.append(dict(P=q.P,D="D02 training intervention",p_features=feat,seed="42",leaf=matched_leaves,target=q.strategy,measured_tiny_gain_pp=q.delta_pp,CI_low_pp=q.ci_low_pp,CI_high_pp=q.ci_high_pp,original_state10=q.before_state,after_state10=q.after_state,evidence="Configuration holdout; same Test-dev images",recommendation="CANDIDATE_VALIDATE_NOT_DEPLOY"))
     save(recs,out/"TARGETED_AUGMENTATION_RECOMMENDATIONS.csv")
     shutil.copy2(VM50/"FINAL_GAP_TRANSITIONS.csv",out/"RQ4_GAP_TRANSITION_FINAL.csv")
     shutil.copy2(U10/"FINAL_UNKNOWN_P_AUGMENTATION.csv",out/"INDEPENDENT_AUGMENTATION_EVIDENCE.csv")

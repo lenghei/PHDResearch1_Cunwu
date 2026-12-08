@@ -1,0 +1,9 @@
+﻿A,B,after_contexts,coverage,before_contexts,additional_contexts,pair,pair_key,mean,CI_low,CI_high,P_contexts,target5_reached
+Gauss_s15,JPEG_q25,3,INSUFFICIENT,2,1,Gauss_s15 × JPEG_q25,Gauss_s15|JPEG_q25,0.906124744154966,0.5877809762954712,1.270070630311966,3,False
+Motion_k21,Haze_dense,3,INSUFFICIENT,1,2,Motion_k21 × Haze_dense,Haze_dense|Motion_k21,5.278003783440426,4.841653752326965,5.986792516708374,3,False
+Underexposed_strong,Shot_low,4,INSUFFICIENT,2,2,Underexposed_strong × Shot_low,Shot_low|Underexposed_strong,0.2626820542511734,0.0369813529774546,0.5638467356562615,4,False
+Gauss_s15,JPEG_q75,5,EXPLORATORY,5,0,Gauss_s15 × JPEG_q75,Gauss_s15|JPEG_q75,-0.2257205093088748,-0.4404773890972137,0.0123296761419624,5,True
+JPEG_q75,Haze_light,5,EXPLORATORY,5,0,JPEG_q75 × Haze_light,Haze_light|JPEG_q75,-0.2506364989143611,-0.4774948537349701,-0.0892590232193469,5,True
+Motion_k7,Gauss_s5,5,EXPLORATORY,5,0,Motion_k7 × Gauss_s5,Gauss_s5|Motion_k7,-0.0292396999974019,-0.2581701196730137,0.1370464723557233,5,True
+Underexposed_mild,Downscale_x1_5,5,EXPLORATORY,5,0,Underexposed_mild × Downscale_x1_5,Downscale_x1_5|Underexposed_mild,-0.0428952323465106,-0.2689015537500381,0.1702491901814937,5,True
+Overexposed_mild,Defocus_r3,6,EXPLORATORY,6,0,Overexposed_mild × Defocus_r3,Defocus_r3|Overexposed_mild,0.1012362427069707,-0.1495059866458177,0.3644438624382019,6,True
