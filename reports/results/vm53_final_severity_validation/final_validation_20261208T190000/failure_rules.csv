@@ -1,0 +1,991 @@
+﻿model,threshold,oracle,fit_P,rule,scope
+M0,3,AP,160,"|--- P:Defocus_r6 <= 0.50
+|   |--- P:Motion_k21 <= 0.50
+|   |   |--- P:Motion_k15 <= 0.50
+|   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |--- P:Motion_k7 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:Motion_k7 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |--- P:Motion_k7 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Motion_k7 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Motion_k15 >  0.50
+|   |   |   |--- class: FAIL
+|   |--- P:Motion_k21 >  0.50
+|   |   |--- class: FAIL
+|--- P:Defocus_r6 >  0.50
+|   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M0,3,JOINT,160,"|--- P:Defocus_r6 <= 0.50
+|   |--- P:Motion_k21 <= 0.50
+|   |   |--- P:Motion_k15 <= 0.50
+|   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |--- P:Motion_k7 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:Motion_k7 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |--- P:Motion_k7 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Motion_k7 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Motion_k15 >  0.50
+|   |   |   |--- class: FAIL
+|   |--- P:Motion_k21 >  0.50
+|   |   |--- class: FAIL
+|--- P:Defocus_r6 >  0.50
+|   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M0,5,AP,160,"|--- P:RollingShutter <= 0.50
+|   |--- P:Defocus_r6 <= 0.50
+|   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |--- P:Downscale_x2 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:Downscale_x2 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |--- P:Shot_high <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Shot_high >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |--- class: FAIL
+|   |--- P:Defocus_r6 >  0.50
+|   |   |--- class: FAIL
+|--- P:RollingShutter >  0.50
+|   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M0,5,JOINT,160,"|--- P:RollingShutter <= 0.50
+|   |--- P:Defocus_r6 <= 0.50
+|   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |--- P:Downscale_x2 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:Downscale_x2 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |--- P:Shot_high <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Shot_high >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |--- class: FAIL
+|   |--- P:Defocus_r6 >  0.50
+|   |   |--- class: FAIL
+|--- P:RollingShutter >  0.50
+|   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M0,7,AP,160,"|--- P:Normal <= 0.50
+|   |--- P:RollingShutter <= 0.50
+|   |   |--- P:Underexposed_mild <= 0.50
+|   |   |   |--- P:Overexposed_mild <= 0.50
+|   |   |   |   |--- D:EndToEnd_NMSFree <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- D:EndToEnd_NMSFree >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Overexposed_mild >  0.50
+|   |   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Underexposed_mild >  0.50
+|   |   |   |--- P:Downscale_x1_5 <= 0.50
+|   |   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Downscale_x1_5 >  0.50
+|   |   |   |   |--- P:Gauss_s5 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Gauss_s5 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |--- P:RollingShutter >  0.50
+|   |   |--- class: FAIL
+|--- P:Normal >  0.50
+|   |--- D:Infer960 <= 0.50
+|   |   |--- P:JPEG_q50 <= 0.50
+|   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |--- D:Small <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:Small >  0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |--- P:Downscale_x2 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Downscale_x2 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:JPEG_q50 >  0.50
+|   |   |   |--- D:Train640 <= 0.50
+|   |   |   |   |--- P:Motion_k15 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Motion_k15 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- D:Train640 >  0.50
+|   |   |   |   |--- D:Infer640 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:Infer640 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |--- D:Infer960 >  0.50
+|   |   |--- P:Downscale_x2 <= 0.50
+|   |   |   |--- P:Defocus_r6 <= 0.50
+|   |   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Defocus_r6 >  0.50
+|   |   |   |   |--- D:YOLO11 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- D:YOLO11 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Downscale_x2 >  0.50
+|   |   |   |--- D:TTA <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- D:TTA >  0.50
+|   |   |   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M0,7,JOINT,160,"|--- P:Normal <= 0.50
+|   |--- P:RollingShutter <= 0.50
+|   |   |--- P:Underexposed_mild <= 0.50
+|   |   |   |--- P:Overexposed_mild <= 0.50
+|   |   |   |   |--- D:EndToEnd_NMSFree <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- D:EndToEnd_NMSFree >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Overexposed_mild >  0.50
+|   |   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Underexposed_mild >  0.50
+|   |   |   |--- P:Downscale_x1_5 <= 0.50
+|   |   |   |   |--- P:JPEG_q75 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:JPEG_q75 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Downscale_x1_5 >  0.50
+|   |   |   |   |--- P:Gauss_s5 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Gauss_s5 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |--- P:RollingShutter >  0.50
+|   |   |--- P:JPEG_q25 <= 0.50
+|   |   |   |--- class: FAIL
+|   |   |--- P:JPEG_q25 >  0.50
+|   |   |   |--- class: FAIL
+|--- P:Normal >  0.50
+|   |--- D:Infer960 <= 0.50
+|   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |--- P:JPEG_q50 <= 0.50
+|   |   |   |   |--- D:Nano <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:Nano >  0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |--- P:JPEG_q50 >  0.50
+|   |   |   |   |--- D:Infer640 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:Infer640 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |--- P:Downscale_x2 <= 0.50
+|   |   |   |   |--- P:JPEG_q75 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:JPEG_q75 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Downscale_x2 >  0.50
+|   |   |   |   |--- class: FAIL
+|   |--- D:Infer960 >  0.50
+|   |   |--- P:Downscale_x2 <= 0.50
+|   |   |   |--- P:Defocus_r6 <= 0.50
+|   |   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Defocus_r6 >  0.50
+|   |   |   |   |--- P:Gauss_s30 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Gauss_s30 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Downscale_x2 >  0.50
+|   |   |   |--- D:YOLO11 <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- D:YOLO11 >  0.50
+|   |   |   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M0,10,AP,160,"|--- D:Infer1536 <= 0.50
+|   |--- D:Infer1280 <= 0.50
+|   |   |--- D:SAHI_Slicing <= 0.50
+|   |   |   |--- class: FAIL
+|   |   |--- D:SAHI_Slicing >  0.50
+|   |   |   |--- P:Normal <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Normal >  0.50
+|   |   |   |   |--- P:JPEG_q75 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:JPEG_q75 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |--- D:Infer1280 >  0.50
+|   |   |--- P:Normal <= 0.50
+|   |   |   |--- P:Overexposed_mild <= 0.50
+|   |   |   |   |--- P:Haze_dense <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Haze_dense >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Overexposed_mild >  0.50
+|   |   |   |   |--- P:Haze_dense <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Haze_dense >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Normal >  0.50
+|   |   |   |--- P:Downscale_x2 <= 0.50
+|   |   |   |   |--- P:RollingShutter <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:RollingShutter >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Downscale_x2 >  0.50
+|   |   |   |   |--- class: FAIL
+|--- D:Infer1536 >  0.50
+|   |--- D:Train640 <= 0.50
+|   |   |--- P:Haze_light <= 0.50
+|   |   |   |--- P:Normal <= 0.50
+|   |   |   |   |--- P:Overexposed_mild <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Overexposed_mild >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Normal >  0.50
+|   |   |   |   |--- class: PASS
+|   |   |--- P:Haze_light >  0.50
+|   |   |   |--- P:Shot_low <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Shot_low >  0.50
+|   |   |   |   |--- class: FAIL
+|   |--- D:Train640 >  0.50
+|   |   |--- P:Shot_low <= 0.50
+|   |   |   |--- P:RollingShutter <= 0.50
+|   |   |   |   |--- P:Shot_high <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Shot_high >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:RollingShutter >  0.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- P:Shot_low >  0.50
+|   |   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M0,10,JOINT,160,"|--- D:Infer1536 <= 0.50
+|   |--- D:Infer1280 <= 0.50
+|   |   |--- D:SAHI_Slicing <= 0.50
+|   |   |   |--- class: FAIL
+|   |   |--- D:SAHI_Slicing >  0.50
+|   |   |   |--- P:Normal <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Normal >  0.50
+|   |   |   |   |--- P:JPEG_q75 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:JPEG_q75 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |--- D:Infer1280 >  0.50
+|   |   |--- P:Normal <= 0.50
+|   |   |   |--- P:Overexposed_mild <= 0.50
+|   |   |   |   |--- P:Haze_dense <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Haze_dense >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Overexposed_mild >  0.50
+|   |   |   |   |--- P:Haze_dense <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Haze_dense >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:Normal >  0.50
+|   |   |   |--- P:Downscale_x2 <= 0.50
+|   |   |   |   |--- P:RollingShutter <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:RollingShutter >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Downscale_x2 >  0.50
+|   |   |   |   |--- class: FAIL
+|--- D:Infer1536 >  0.50
+|   |--- D:Train640 <= 0.50
+|   |   |--- P:Haze_light <= 0.50
+|   |   |   |--- P:Normal <= 0.50
+|   |   |   |   |--- P:Overexposed_mild <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Overexposed_mild >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Normal >  0.50
+|   |   |   |   |--- class: PASS
+|   |   |--- P:Haze_light >  0.50
+|   |   |   |--- P:Shot_low <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Shot_low >  0.50
+|   |   |   |   |--- class: FAIL
+|   |--- D:Train640 >  0.50
+|   |   |--- P:Shot_low <= 0.50
+|   |   |   |--- P:RollingShutter <= 0.50
+|   |   |   |   |--- P:Shot_high <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Shot_high >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:RollingShutter >  0.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- P:Shot_low >  0.50
+|   |   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M1,3,AP,160,"|--- S:MotionBlur <= 0.50
+|   |--- Param:radius <= 1.50
+|   |   |--- D:Infer640 <= 0.50
+|   |   |   |--- Param:sigma <= 10.25
+|   |   |   |   |--- Param:bias <= -35.00
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- Param:bias >  -35.00
+|   |   |   |   |   |--- class: PASS
+|   |   |   |--- Param:sigma >  10.25
+|   |   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |--- D:Infer640 >  0.50
+|   |   |   |--- D:SAHI_Slicing <= 0.50
+|   |   |   |   |--- D:Small <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:Small >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:SAHI_Slicing >  0.50
+|   |   |   |   |--- P:JPEG_q75 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:JPEG_q75 >  0.50
+|   |   |   |   |   |--- class: PASS
+|   |--- Param:radius >  1.50
+|   |   |--- P:degradation_count <= 4.50
+|   |   |   |--- S:Defocus <= 1.50
+|   |   |   |   |--- Param:sigma <= 2.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- Param:sigma >  2.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- S:Defocus >  1.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- P:degradation_count >  4.50
+|   |   |   |--- class: FAIL
+|--- S:MotionBlur >  0.50
+|   |--- P:degradation_count <= 3.00
+|   |   |--- Param:sigma <= 10.25
+|   |   |   |--- D:Small <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Small >  0.50
+|   |   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |--- Param:sigma >  10.25
+|   |   |   |--- class: FAIL
+|   |--- P:degradation_count >  3.00
+|   |   |--- P:Underexposed_mild <= 0.50
+|   |   |   |--- S:low_light <= 1.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- S:low_light >  1.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- P:Underexposed_mild >  0.50
+|   |   |   |--- P:degradation_count <= 5.50
+|   |   |   |   |--- S:RollingShutter <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- S:RollingShutter >  0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |--- P:degradation_count >  5.50
+|   |   |   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M1,3,JOINT,160,"|--- S:MotionBlur <= 0.50
+|   |--- Param:radius <= 1.50
+|   |   |--- D:infer_size_numeric <= 1.25
+|   |   |   |--- D:Nano <= 0.50
+|   |   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Nano >  0.50
+|   |   |   |   |--- Param:sigma <= 10.25
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- Param:sigma >  10.25
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- D:infer_size_numeric >  1.25
+|   |   |   |--- D:INT8 <= 0.50
+|   |   |   |   |--- P:Shot_high <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:Shot_high >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:INT8 >  0.50
+|   |   |   |   |--- P:degradation_count <= 2.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:degradation_count >  2.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |--- Param:radius >  1.50
+|   |   |--- P:degradation_count <= 4.50
+|   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |--- P:Gauss_s5 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Gauss_s5 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |--- P:degradation_count >  4.50
+|   |   |   |--- class: FAIL
+|--- S:MotionBlur >  0.50
+|   |--- P:degradation_count <= 3.00
+|   |   |--- S:MotionBlur <= 1.50
+|   |   |   |--- D:Small <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Small >  0.50
+|   |   |   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |--- S:MotionBlur >  1.50
+|   |   |   |--- class: FAIL
+|   |--- P:degradation_count >  3.00
+|   |   |--- P:Underexposed_mild <= 0.50
+|   |   |   |--- class: FAIL
+|   |   |--- P:Underexposed_mild >  0.50
+|   |   |   |--- P:degradation_count <= 5.50
+|   |   |   |   |--- Param:factor <= 0.75
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- Param:factor >  0.75
+|   |   |   |   |   |--- class: PASS
+|   |   |   |--- P:degradation_count >  5.50
+|   |   |   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M1,5,AP,160,"|--- Param:kernel <= 3.50
+|   |--- Param:radius <= 1.50
+|   |   |--- Param:sigma <= 2.75
+|   |   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |   |--- D:YOLO26 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:YOLO26 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |   |--- P:degradation_count <= 2.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:degradation_count >  2.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- Param:sigma >  2.75
+|   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |--- P:JPEG_q25 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:JPEG_q25 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |--- Param:radius >  1.50
+|   |   |--- class: FAIL
+|--- Param:kernel >  3.50
+|   |--- D:TTA <= 0.50
+|   |   |--- class: FAIL
+|   |--- D:TTA >  0.50
+|   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M1,5,JOINT,160,"|--- Param:kernel <= 3.50
+|   |--- Param:radius <= 1.50
+|   |   |--- Param:sigma <= 2.75
+|   |   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |   |--- D:YOLO26 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:YOLO26 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |   |--- P:degradation_count <= 2.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:degradation_count >  2.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- Param:sigma >  2.75
+|   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |--- P:JPEG_q25 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:JPEG_q25 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |--- Param:radius >  1.50
+|   |   |--- class: FAIL
+|--- Param:kernel >  3.50
+|   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M1,7,AP,160,"|--- Param:kernel <= 3.50
+|   |--- P:degradation_count <= 2.50
+|   |   |--- D:Infer960 <= 0.50
+|   |   |   |--- Param:sigma <= 10.25
+|   |   |   |   |--- S:JPEG <= 1.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- S:JPEG >  1.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- Param:sigma >  10.25
+|   |   |   |   |--- D:Small <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- D:Small >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |--- D:Infer960 >  0.50
+|   |   |   |--- S:GaussianNoise <= 1.50
+|   |   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- S:GaussianNoise >  1.50
+|   |   |   |   |--- class: FAIL
+|   |--- P:degradation_count >  2.50
+|   |   |--- S:Defocus <= 0.50
+|   |   |   |--- P:Underexposed_strong <= 0.50
+|   |   |   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- P:Underexposed_strong >  0.50
+|   |   |   |   |--- S:ShotNoise <= 1.00
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- S:ShotNoise >  1.00
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- S:Defocus >  0.50
+|   |   |   |--- S:under <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- S:under >  0.50
+|   |   |   |   |--- class: FAIL
+|--- Param:kernel >  3.50
+|   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M1,7,JOINT,160,"|--- Param:kernel <= 3.50
+|   |--- D:Infer960 <= 0.50
+|   |   |--- P:degradation_count <= 2.50
+|   |   |   |--- Param:sigma <= 10.25
+|   |   |   |   |--- D:Nano <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:Nano >  0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |--- Param:sigma >  10.25
+|   |   |   |   |--- D:Nano <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:Nano >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- P:degradation_count >  2.50
+|   |   |   |--- S:Defocus <= 0.50
+|   |   |   |   |--- Param:bias <= -35.00
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- Param:bias >  -35.00
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- S:Defocus >  0.50
+|   |   |   |   |--- P:Haze_light <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Haze_light >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |--- D:Infer960 >  0.50
+|   |   |--- P:degradation_count <= 2.50
+|   |   |   |--- S:GaussianNoise <= 1.50
+|   |   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- S:GaussianNoise >  1.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- P:degradation_count >  2.50
+|   |   |   |--- P:Underexposed_mild <= 0.50
+|   |   |   |   |--- P:Normal <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Normal >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Underexposed_mild >  0.50
+|   |   |   |   |--- D:YOLOv8 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- D:YOLOv8 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|--- Param:kernel >  3.50
+|   |--- S:JPEG <= 0.50
+|   |   |--- class: FAIL
+|   |--- S:JPEG >  0.50
+|   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M1,10,AP,160,"|--- P:degradation_count <= 2.50
+|   |--- D:YOLO11 <= 0.50
+|   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |--- D:FullFrame <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:FullFrame >  0.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |--- Param:sigma <= 10.25
+|   |   |   |   |--- P:JPEG_q50 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:JPEG_q50 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- Param:sigma >  10.25
+|   |   |   |   |--- class: FAIL
+|   |--- D:YOLO11 >  0.50
+|   |   |--- D:Infer1536 <= 0.50
+|   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- D:Infer1536 >  0.50
+|   |   |   |--- class: PASS
+|--- P:degradation_count >  2.50
+|   |--- P:Motion_k15 <= 0.50
+|   |   |--- class: FAIL
+|   |--- P:Motion_k15 >  0.50
+|   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M1,10,JOINT,160,"|--- P:degradation_count <= 2.50
+|   |--- D:YOLO11 <= 0.50
+|   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |--- D:FullFrame <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:FullFrame >  0.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |--- Param:sigma <= 10.25
+|   |   |   |   |--- P:JPEG_q50 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:JPEG_q50 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- Param:sigma >  10.25
+|   |   |   |   |--- class: FAIL
+|   |--- D:YOLO11 >  0.50
+|   |   |--- D:Infer1536 <= 0.50
+|   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- D:Infer1536 >  0.50
+|   |   |   |--- class: PASS
+|--- P:degradation_count >  2.50
+|   |--- P:Motion_k15 <= 0.50
+|   |   |--- class: FAIL
+|   |--- P:Motion_k15 >  0.50
+|   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M2,3,AP,160,"|--- Param:kernel <= 3.50
+|   |--- S:Defocus <= 0.50
+|   |   |--- D:Infer640 <= 0.50
+|   |   |   |--- PD:S:GaussianNoise*D:INT8 <= 0.50
+|   |   |   |   |--- PD:S:GaussianNoise*D:CLAHE_Pre <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- PD:S:GaussianNoise*D:CLAHE_Pre >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- PD:S:GaussianNoise*D:INT8 >  0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |--- D:Infer640 >  0.50
+|   |   |   |--- D:SAHI_Slicing <= 0.50
+|   |   |   |   |--- D:Small <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:Small >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:SAHI_Slicing >  0.50
+|   |   |   |   |--- P:JPEG_q75 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:JPEG_q75 >  0.50
+|   |   |   |   |   |--- class: PASS
+|   |--- S:Defocus >  0.50
+|   |   |--- PD:S:ShotNoise*D:infer_size_numeric <= 0.50
+|   |   |   |--- PD:S:Haze*D:infer_size_numeric <= 1.75
+|   |   |   |   |--- P:Normal <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Normal >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- PD:S:Haze*D:infer_size_numeric >  1.75
+|   |   |   |   |--- class: FAIL
+|   |   |--- PD:S:ShotNoise*D:infer_size_numeric >  0.50
+|   |   |   |--- class: FAIL
+|--- Param:kernel >  3.50
+|   |--- P:degradation_count <= 3.00
+|   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |--- D:Small <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Small >  0.50
+|   |   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |--- class: FAIL
+|   |--- P:degradation_count >  3.00
+|   |   |--- PP:Downscale_x1_5*Underexposed_mild <= 0.50
+|   |   |   |--- D:train_size_numeric <= 1.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- D:train_size_numeric >  1.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- PP:Downscale_x1_5*Underexposed_mild >  0.50
+|   |   |   |--- P:Motion_k7 <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Motion_k7 >  0.50
+|   |   |   |   |--- class: PASS
+",Historic primary fit P only; not tuned on A or B
+M2,3,JOINT,160,"|--- PD:S:MotionBlur*D:infer_size_numeric <= 0.50
+|   |--- S:Defocus <= 0.50
+|   |   |--- D:infer_size_numeric <= 1.25
+|   |   |   |--- D:Nano <= 0.50
+|   |   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Nano >  0.50
+|   |   |   |   |--- PD:S:under*D:YOLO26 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- PD:S:under*D:YOLO26 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- D:infer_size_numeric >  1.25
+|   |   |   |--- PD:S:GaussianNoise*D:INT8 <= 0.50
+|   |   |   |   |--- PD:S:GaussianNoise*D:CLAHE_Pre <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- PD:S:GaussianNoise*D:CLAHE_Pre >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- PD:S:GaussianNoise*D:INT8 >  0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |--- S:Defocus >  0.50
+|   |   |--- Param:photons <= 10.00
+|   |   |   |--- PD:S:Haze*D:infer_size_numeric <= 1.75
+|   |   |   |   |--- P:Defocus_r3 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- P:Defocus_r3 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- PD:S:Haze*D:infer_size_numeric >  1.75
+|   |   |   |   |--- S:Downscale <= 1.00
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- S:Downscale >  1.00
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- Param:photons >  10.00
+|   |   |   |--- class: FAIL
+|--- PD:S:MotionBlur*D:infer_size_numeric >  0.50
+|   |--- P:degradation_count <= 3.00
+|   |   |--- Param:sigma <= 10.25
+|   |   |   |--- D:Small <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Small >  0.50
+|   |   |   |   |--- PD:S:MotionBlur*D:infer_size_numeric <= 1.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- PD:S:MotionBlur*D:infer_size_numeric >  1.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |--- Param:sigma >  10.25
+|   |   |   |--- class: FAIL
+|   |--- P:degradation_count >  3.00
+|   |   |--- PP:Downscale_x1_5*Underexposed_mild <= 0.50
+|   |   |   |--- class: FAIL
+|   |   |--- PP:Downscale_x1_5*Underexposed_mild >  0.50
+|   |   |   |--- P:Motion_k7 <= 0.50
+|   |   |   |   |--- PD:S:under*D:YOLO26 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- PD:S:under*D:YOLO26 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- P:Motion_k7 >  0.50
+|   |   |   |   |--- class: PASS
+",Historic primary fit P only; not tuned on A or B
+M2,5,AP,160,"|--- S:MotionBlur <= 0.50
+|   |--- S:Defocus <= 0.50
+|   |   |--- S:GaussianNoise <= 0.50
+|   |   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |   |--- D:YOLO26 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:YOLO26 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |   |--- PD:S:ShotNoise*D:infer_size_numeric <= 1.00
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- PD:S:ShotNoise*D:infer_size_numeric >  1.00
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- S:GaussianNoise >  0.50
+|   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |--- PD:S:JPEG*D:infer_size_numeric <= 5.40
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- PD:S:JPEG*D:infer_size_numeric >  5.40
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |--- S:Defocus >  0.50
+|   |   |--- class: FAIL
+|--- S:MotionBlur >  0.50
+|   |--- PD:S:Rain*D:INT8 <= 0.50
+|   |   |--- class: FAIL
+|   |--- PD:S:Rain*D:INT8 >  0.50
+|   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M2,5,JOINT,160,"|--- S:MotionBlur <= 0.50
+|   |--- S:Defocus <= 0.50
+|   |   |--- S:GaussianNoise <= 0.50
+|   |   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |   |--- D:YOLO26 <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:YOLO26 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |   |--- PD:S:ShotNoise*D:infer_size_numeric <= 1.00
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- PD:S:ShotNoise*D:infer_size_numeric >  1.00
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- S:GaussianNoise >  0.50
+|   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |--- PD:S:JPEG*D:infer_size_numeric <= 5.40
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- PD:S:JPEG*D:infer_size_numeric >  5.40
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |--- P:Gauss_s15 <= 0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- P:Gauss_s15 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |--- S:Defocus >  0.50
+|   |   |--- class: FAIL
+|--- S:MotionBlur >  0.50
+|   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M2,7,AP,160,"|--- Param:kernel <= 3.50
+|   |--- P:degradation_count <= 2.50
+|   |   |--- D:Infer960 <= 0.50
+|   |   |   |--- PD:S:JPEG*D:YOLOv8 <= 1.50
+|   |   |   |   |--- S:GaussianNoise <= 1.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- S:GaussianNoise >  1.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- PD:S:JPEG*D:YOLOv8 >  1.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |--- D:Infer960 >  0.50
+|   |   |   |--- S:GaussianNoise <= 1.50
+|   |   |   |   |--- PD:S:Defocus*D:infer_size_numeric <= 0.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- PD:S:Defocus*D:infer_size_numeric >  0.75
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- S:GaussianNoise >  1.50
+|   |   |   |   |--- class: FAIL
+|   |--- P:degradation_count >  2.50
+|   |   |--- PD:S:Defocus*D:infer_size_numeric <= 0.50
+|   |   |   |--- S:under <= 1.50
+|   |   |   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- S:under >  1.50
+|   |   |   |   |--- S:Downscale <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- S:Downscale >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |--- PD:S:Defocus*D:infer_size_numeric >  0.50
+|   |   |   |--- PD:S:ShotNoise*D:infer_size_numeric <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- PD:S:ShotNoise*D:infer_size_numeric >  0.50
+|   |   |   |   |--- class: FAIL
+|--- Param:kernel >  3.50
+|   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M2,7,JOINT,160,"|--- PD:S:MotionBlur*D:infer_size_numeric <= 0.50
+|   |--- D:Infer960 <= 0.50
+|   |   |--- P:degradation_count <= 2.50
+|   |   |   |--- S:GaussianNoise <= 1.50
+|   |   |   |   |--- D:Nano <= 0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |   |--- D:Nano >  0.50
+|   |   |   |   |   |--- class: PASS
+|   |   |   |--- S:GaussianNoise >  1.50
+|   |   |   |   |--- PP:Gauss_s15*JPEG_q75 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- PP:Gauss_s15*JPEG_q75 >  0.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |--- P:degradation_count >  2.50
+|   |   |   |--- PD:S:Defocus*D:infer_size_numeric <= 0.50
+|   |   |   |   |--- Param:gain <= 0.85
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- Param:gain >  0.85
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- PD:S:Defocus*D:infer_size_numeric >  0.50
+|   |   |   |   |--- D:Infer1280 <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- D:Infer1280 >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |--- D:Infer960 >  0.50
+|   |   |--- P:degradation_count <= 2.50
+|   |   |   |--- S:GaussianNoise <= 1.50
+|   |   |   |   |--- Param:radius <= 1.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- Param:radius >  1.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- S:GaussianNoise >  1.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- P:degradation_count >  2.50
+|   |   |   |--- PD:S:Rain*D:YOLOv8 <= 0.50
+|   |   |   |   |--- class: FAIL
+|   |   |   |--- PD:S:Rain*D:YOLOv8 >  0.50
+|   |   |   |   |--- S:JPEG <= 1.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- S:JPEG >  1.50
+|   |   |   |   |   |--- class: FAIL
+|--- PD:S:MotionBlur*D:infer_size_numeric >  0.50
+|   |--- P:JPEG_q75 <= 0.50
+|   |   |--- class: FAIL
+|   |--- P:JPEG_q75 >  0.50
+|   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M2,10,AP,160,"|--- P:degradation_count <= 2.50
+|   |--- D:YOLO11 <= 0.50
+|   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |--- PD:S:Downscale*D:YOLOv8 <= 0.50
+|   |   |   |   |--- S:MotionBlur <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- S:MotionBlur >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- PD:S:Downscale*D:YOLOv8 >  0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |--- S:GaussianNoise <= 1.50
+|   |   |   |   |--- Param:kernel <= 3.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- Param:kernel >  3.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- S:GaussianNoise >  1.50
+|   |   |   |   |--- class: FAIL
+|   |--- D:YOLO11 >  0.50
+|   |   |--- D:infer_size_numeric <= 2.20
+|   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- D:infer_size_numeric >  2.20
+|   |   |   |--- class: PASS
+|--- P:degradation_count >  2.50
+|   |--- PD:S:low_light*D:YOLO11 <= 1.50
+|   |   |--- class: FAIL
+|   |--- PD:S:low_light*D:YOLO11 >  1.50
+|   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B
+M2,10,JOINT,160,"|--- P:degradation_count <= 2.50
+|   |--- D:YOLO11 <= 0.50
+|   |   |--- D:infer_size_numeric <= 1.75
+|   |   |   |--- PD:S:Downscale*D:YOLOv8 <= 0.50
+|   |   |   |   |--- S:MotionBlur <= 0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |   |--- S:MotionBlur >  0.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- PD:S:Downscale*D:YOLOv8 >  0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |--- D:infer_size_numeric >  1.75
+|   |   |   |--- S:GaussianNoise <= 1.50
+|   |   |   |   |--- Param:kernel <= 3.50
+|   |   |   |   |   |--- class: UNCERTAIN
+|   |   |   |   |--- Param:kernel >  3.50
+|   |   |   |   |   |--- class: FAIL
+|   |   |   |--- S:GaussianNoise >  1.50
+|   |   |   |   |--- class: FAIL
+|   |--- D:YOLO11 >  0.50
+|   |   |--- D:infer_size_numeric <= 2.20
+|   |   |   |--- D:Infer960 <= 0.50
+|   |   |   |   |--- class: UNCERTAIN
+|   |   |   |--- D:Infer960 >  0.50
+|   |   |   |   |--- class: FAIL
+|   |   |--- D:infer_size_numeric >  2.20
+|   |   |   |--- class: PASS
+|--- P:degradation_count >  2.50
+|   |--- PD:S:low_light*D:YOLO11 <= 1.50
+|   |   |--- class: FAIL
+|   |--- PD:S:low_light*D:YOLO11 >  1.50
+|   |   |--- class: FAIL
+",Historic primary fit P only; not tuned on A or B

@@ -1,0 +1,1441 @@
+﻿round,version,model,estimator,target,threshold,scope,actual,predicted,n
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,67
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,4
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,4
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+A,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,4
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,84
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,10
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+A,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,79
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,12
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,4
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+A,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,84
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,15
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,4
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+A,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,6
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,85
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,1
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,8
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+A,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,81
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,7
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,4
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+A,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,84
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,15
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,52
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,4
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,19
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,2
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+A,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,6
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,54
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,25
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,7
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,4
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,4
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,2
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+A,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,47
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,23
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,21
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+A,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,60
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,39
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,52
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,4
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,19
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,2
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+A,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,6
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,54
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,25
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,7
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,4
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,4
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,2
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+A,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,53
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,23
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,15
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+A,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,60
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,39
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,67
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,6
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,6
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,84
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,10
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+A,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,87
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,1
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,5
+A,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,97
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,2
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,5
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,7
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,84
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,1
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,10
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+A,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,88
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,1
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,2
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+A,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,97
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,2
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,55
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,17
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,13
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,2
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+A,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,5
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,82
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,9
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+A,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,74
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,4
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,13
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+A,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,5
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,83
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,16
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,62
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,8
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+A,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,5
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,82
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,9
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+A,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,74
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,8
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,9
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,5
+A,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,83
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,16
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,67
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,5
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+A,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,5
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,83
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,10
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+A,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,88
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+A,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,96
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,4
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+A,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,4
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,83
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,10
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+A,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,1
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,4
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,5
+A,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,96
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,35
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,20
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,20
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,16
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+A,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,5
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,81
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,4
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,8
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+A,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,74
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,8
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,9
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,5
+A,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,13
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,43
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,20
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,12
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,16
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+A,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,5
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,81
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,4
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,8
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+A,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,80
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,8
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,5
+A,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,13
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+A,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,FAIL,FAIL,75
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,FAIL,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,FAIL,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,PASS,FAIL,17
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,PASS,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,PASS,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,UNCERTAIN,FAIL,8
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,UNCERTAIN,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,UNCERTAIN,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,FAIL,FAIL,75
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,FAIL,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,FAIL,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,PASS,FAIL,17
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,PASS,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,PASS,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,UNCERTAIN,FAIL,8
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,UNCERTAIN,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,UNCERTAIN,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,FAIL,FAIL,86
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,FAIL,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,FAIL,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,PASS,FAIL,10
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,PASS,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,PASS,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,UNCERTAIN,FAIL,4
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,UNCERTAIN,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,UNCERTAIN,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,FAIL,FAIL,86
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,FAIL,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,FAIL,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,PASS,FAIL,10
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,PASS,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,PASS,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,UNCERTAIN,FAIL,4
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,UNCERTAIN,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,UNCERTAIN,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,FAIL,FAIL,91
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,FAIL,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,FAIL,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,PASS,FAIL,1
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,PASS,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,PASS,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,UNCERTAIN,FAIL,8
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,UNCERTAIN,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,UNCERTAIN,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,FAIL,FAIL,91
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,FAIL,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,FAIL,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,PASS,FAIL,1
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,PASS,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,PASS,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,UNCERTAIN,FAIL,8
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,UNCERTAIN,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,UNCERTAIN,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,FAIL,FAIL,99
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,FAIL,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,FAIL,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,PASS,FAIL,0
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,PASS,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,PASS,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,UNCERTAIN,FAIL,1
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,UNCERTAIN,PASS,0
+A,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,UNCERTAIN,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,FAIL,FAIL,99
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,FAIL,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,FAIL,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,PASS,FAIL,0
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,PASS,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,PASS,UNCERTAIN,0
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,UNCERTAIN,FAIL,1
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,UNCERTAIN,PASS,0
+A,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,12
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,A_CALIBRATED,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,79
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,5
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,12
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,A_CALIBRATED,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,11
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,9
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,17
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,A_CALIBRATED,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,78
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,1
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,5
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,12
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,A_CALIBRATED,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,11
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,79
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,17
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,4
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,11
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,79
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,17
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,4
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,11
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,69
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,1
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,4
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,22
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,77
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,5
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,12
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,A_CALIBRATED,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,84
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,2
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,5
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,6
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,22
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,77
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,A_CALIBRATED,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,84
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,2
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,5
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,6
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,69
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,5
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,21
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,75
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,4
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,16
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+B,A_CALIBRATED,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,11
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,69
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,76
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+B,A_CALIBRATED,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,11
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,69
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,2
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,24
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,77
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,4
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,13
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,A_CALIBRATED,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,84
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,2
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,6
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,5
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,25
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,76
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+B,A_CALIBRATED,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,82
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,4
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,5
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,6
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,68
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,73
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,6
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,17
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+B,A_CALIBRATED,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,11
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,62
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,6
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,73
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,6
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,17
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+B,A_CALIBRATED,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,86
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,11
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,98
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,A_CALIBRATED,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,67
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,7
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,19
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,ORIGINAL,M0,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,77
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,5
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,8
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,4
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,2
+B,ORIGINAL,M0,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,81
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,4
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,4
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,6
+B,ORIGINAL,M0,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,85
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,13
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M0,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,63
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,5
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,7
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,19
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,ORIGINAL,M0,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,77
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,0
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,3
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,ORIGINAL,M0,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,80
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,5
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,6
+B,ORIGINAL,M0,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,85
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,13
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M0,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,47
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,21
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M0,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,51
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,25
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,4
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,10
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,3
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,ORIGINAL,M0,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,62
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,19
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,5
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,8
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+B,ORIGINAL,M0,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,72
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,26
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M0,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,47
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,21
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M0,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,51
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,25
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,3
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,4
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,10
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,3
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,1
+B,ORIGINAL,M0,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,62
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,19
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,5
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,8
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+B,ORIGINAL,M0,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,72
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,26
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M0,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,60
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,11
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,4
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,21
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M1,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,76
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,3
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+B,ORIGINAL,M1,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,82
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,2
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,6
+B,ORIGINAL,M1,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,92
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,6
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M1,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,61
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,10
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,3
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,22
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M1,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,76
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,3
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+B,ORIGINAL,M1,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,82
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,2
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,1
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,6
+B,ORIGINAL,M1,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,92
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,6
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M1,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,50
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,18
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,21
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,5
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M1,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,75
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+B,ORIGINAL,M1,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,72
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,9
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,2
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,5
+B,ORIGINAL,M1,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,6
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,80
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,18
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M1,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,55
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,13
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M1,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,75
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,15
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,3
+B,ORIGINAL,M1,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,72
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,9
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,2
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,7
+B,ORIGINAL,M1,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,4
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,80
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,18
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M1,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,61
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,1
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,9
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,25
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M2,RF,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,75
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,2
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,2
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,2
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+B,ORIGINAL,M2,RF,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,80
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,2
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,7
+B,ORIGINAL,M2,RF,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,92
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,6
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M2,RF,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,61
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,10
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M2,RF,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,75
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,3
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,14
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,2
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+B,ORIGINAL,M2,RF,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,80
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,2
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,3
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,7
+B,ORIGINAL,M2,RF,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,92
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,6
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M2,RF,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,28
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,21
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,22
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M2,Tree,AP,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,73
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,16
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+B,ORIGINAL,M2,Tree,AP,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,72
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,9
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,2
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,7
+B,ORIGINAL,M2,Tree,AP,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,4
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,85
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,13
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M2,Tree,AP,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,34
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,21
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,16
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,26
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M2,Tree,JOINT,3,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,3
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,73
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,1
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,16
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,1
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,0
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,4
+B,ORIGINAL,M2,Tree,JOINT,5,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,0
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,74
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,5
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,7
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,1
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,2
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,2
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,7
+B,ORIGINAL,M2,Tree,JOINT,7,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,2
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,FAIL,85
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,PASS,0
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,FAIL,UNCERTAIN,13
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,FAIL,0
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,PASS,0
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,PASS,UNCERTAIN,0
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,FAIL,1
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,PASS,0
+B,ORIGINAL,M2,Tree,JOINT,10,100 or accepted subset of new P only; fixed 95% image oracle + P-cluster descriptive CI,UNCERTAIN,UNCERTAIN,1
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,FAIL,FAIL,71
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,FAIL,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,FAIL,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,PASS,FAIL,26
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,PASS,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,PASS,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,UNCERTAIN,FAIL,3
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,UNCERTAIN,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,3,Same P holdout,UNCERTAIN,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,FAIL,FAIL,71
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,FAIL,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,FAIL,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,PASS,FAIL,26
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,PASS,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,PASS,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,UNCERTAIN,FAIL,3
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,UNCERTAIN,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,3,Same P holdout,UNCERTAIN,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,FAIL,FAIL,79
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,FAIL,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,FAIL,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,PASS,FAIL,17
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,PASS,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,PASS,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,UNCERTAIN,FAIL,4
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,UNCERTAIN,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,5,Same P holdout,UNCERTAIN,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,FAIL,FAIL,79
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,FAIL,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,FAIL,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,PASS,FAIL,17
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,PASS,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,PASS,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,UNCERTAIN,FAIL,4
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,UNCERTAIN,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,5,Same P holdout,UNCERTAIN,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,FAIL,FAIL,86
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,FAIL,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,FAIL,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,PASS,FAIL,3
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,PASS,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,PASS,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,UNCERTAIN,FAIL,11
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,UNCERTAIN,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,7,Same P holdout,UNCERTAIN,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,FAIL,FAIL,86
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,FAIL,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,FAIL,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,PASS,FAIL,3
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,PASS,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,PASS,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,UNCERTAIN,FAIL,11
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,UNCERTAIN,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,7,Same P holdout,UNCERTAIN,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,FAIL,FAIL,98
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,FAIL,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,FAIL,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,PASS,FAIL,0
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,PASS,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,PASS,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,UNCERTAIN,FAIL,2
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,UNCERTAIN,PASS,0
+B,BASELINE,Always_FAIL,Rule,AP,10,Same P holdout,UNCERTAIN,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,FAIL,FAIL,98
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,FAIL,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,FAIL,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,PASS,FAIL,0
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,PASS,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,PASS,UNCERTAIN,0
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,UNCERTAIN,FAIL,2
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,UNCERTAIN,PASS,0
+B,BASELINE,Always_FAIL,Rule,JOINT,10,Same P holdout,UNCERTAIN,UNCERTAIN,0

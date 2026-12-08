@@ -1,0 +1,7 @@
+{
+  "source_archive": "final_validation_20261208T190000",
+  "total_matched_factor_contexts": 508,
+  "historical_matched_factor_contexts": 203,
+  "new_matched_factor_contexts": 305,
+  "note": "The v1 PAIRING_ACCEPTANCE new_matched_pair_count field was actually total; this corrects the field label, not any AP or CI. Layout-only revision: source CSV values unchanged."
+}

@@ -11,7 +11,7 @@ def main(out):
     f=out/"FINAL_PAPER_FIGURES";f.mkdir(exist_ok=True);manifest=[]
     def read(n):return pd.read_csv(out/n)
     def save(fig,i,name,data,source,subtitle):
-        stem=f"Fig{i:02d}_{name}";data.to_csv(f/(stem+".csv"),index=False,encoding="utf-8-sig");fig.text(.5,.965,subtitle,ha="center",va="center",fontsize=8,color="#4F6575");fig.tight_layout(rect=[0,0,1,.93])
+        stem=f"Fig{i:02d}_{name}";data.to_csv(f/(stem+".csv"),index=False,encoding="utf-8-sig");fig._suptitle.set_position((.5,.992));fig._suptitle.set_verticalalignment("top");fig.text(.5,.941,subtitle,ha="center",va="top",fontsize=8,color="#4F6575");fig.tight_layout(rect=[0,0,1,.887])
         for ext in ("png","pdf","svg"):
             p=f/(stem+"."+ext);fig.savefig(p,dpi=300,bbox_inches="tight");manifest.append(dict(figure=i,file=p.relative_to(out).as_posix(),sha256=sha(p),source_csv=(f/(stem+".csv")).relative_to(out).as_posix(),csv_sha256=sha(f/(stem+".csv")),source_table=source,generator_sha256=sha(Path(__file__))))
         plt.close(fig)

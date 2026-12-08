@@ -1,0 +1,21 @@
+{
+  "source_run": "final_validation_20261208T190000",
+  "source_seal_sha256": "9b2a274680c00586fff3d7e1d90be29837bf502a8f7d2ac96c7e46f517a5d84b",
+  "layout_generator_sha256": "0ae9ca404b6bea375075ac2b60e66b6e1cc1923b86767a19b65443c8d1c88d25",
+  "summary_generator_sha256": "eedb7807b8be2ead0225a54ecdb89f815363aeb8c2a00b71a9a3ab6c6c59582b",
+  "source_tables": {
+    "round_A_results.csv": "46d985fd4de9b6a9e901076306116473b95b2f5fe7127d626c2323123c4724ef",
+    "round_B_results.csv": "a1d6fe8626f522b82855dd658ef636eb21389c6ac52e26cfdbe78f966d9089eb",
+    "matched_factor_details.csv": "bcc925703dd4e98b46d407d28efa57f04a2639a4fb1e60cbfdd2ae46b6ac2fe9",
+    "prediction_regression_metrics.csv": "3a66b862ca97f9daa2d18597b2bac51e2f1995fcd86936d6e8ac43dbab15557c",
+    "prediction_classification_metrics.csv": "da16dcf01d418bc8c3b4aa496adcd7e4c52394fb89f3b51d5cf199720c618f15",
+    "severity_effects.csv": "a427da6dabad5266d1cb7444d8da3965dcea0b568690d984565abdb6178f2394",
+    "matched_triple_interactions.csv": "8ee43f2f31b3de78a1c3091a3672eda7a7c9ce2372dd2ea96fc79efcba7a101c",
+    "uavdt_actual_results.csv": "63ef8cffe6fcd5cc0285d5e4be665ab249d9f6ee4d036c2f601710b993287f0c",
+    "RQ4_GAP_PORTFOLIO_COUNTS.csv": "880c027b12fa729e8494bcdeae6b7a2045149790d664d99198fc909722356e1e"
+  },
+  "scope": "Layout and sourced summary only; no new experimental data",
+  "original_figure_code_git_commit": "922ba7ae1ff10717030ccf471894dd667d91a36a",
+  "original_figure_code_sha256_windows_CRLF": "8af097f1940169fdeaab1a068bd47d6567be3d8fd064565fdcc75f5bd07b704c",
+  "original_figure_code_git_blob_sha256_LF": "70ac3650341adf60387204e42b5cacf87bdc3c68528a9df0498f5872aa71b4d7"
+}

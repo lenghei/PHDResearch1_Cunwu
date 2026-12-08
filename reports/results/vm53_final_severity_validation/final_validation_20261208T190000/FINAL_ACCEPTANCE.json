@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "round_completed": {
+    "A": 100,
+    "B": 100
+  },
+  "GPU_seconds": 29068.50420239987,
+  "images": 322000,
+  "new_YOLO_epochs": 0,
+  "peak_C": 82,
+  "actual_device": "RTX4060 Laptop",
+  "independent_configuration_not_images": true,
+  "thresholds": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "primary_threshold": 10,
+  "UAVDT_new_GPU": 0,
+  "figures": 10,
+  "stages": [
+    {
+      "stage": "existing + matched analysis",
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "stage": "UAVDT CPU metric replay",
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "stage": "paper figures",
+      "status": "PASS",
+      "returncode": 0
+    }
+  ],
+  "git_push": false,
+  "sealed_utc": "2026-12-08T19:19:10.201488+00:00"
+}

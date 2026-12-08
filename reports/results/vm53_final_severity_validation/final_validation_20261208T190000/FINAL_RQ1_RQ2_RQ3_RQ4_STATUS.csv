@@ -1,0 +1,5 @@
+﻿RQ,status,evidence,limitation
+RQ1,PASS,"Original FM_P/FM_D SHA, 46,368 / 635,904 logical; 200 selected P independently SAT checked; tested scope",Not empirical evaluation of all logical D; author assumptions not physically calibrated
+RQ2,PARTIAL,Original 4000 and VM51 40 D04 plus 200 new D04 P; matched singles/pairs/triples,Observed contexts only; no full space causal inference
+RQ3,PARTIAL,"Grouped original prediction; A 100/100 calibration and B 100/100 frozen confirmation, UAVDT 20 complete sequences","Same Test-dev images, purposeful strata, no validated numerical UAVDT FM_P mapping; external Oracle ABSTAIN"
+RQ4,PARTIAL,"17 one-epoch arms and 189 post-training cells, matched augmentation effects and Gap transitions",Formal 100 epochs and full original 200P post-retraining reevaluation not complete; no confirmed original 10% portfolio closure
