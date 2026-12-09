@@ -1,0 +1,2 @@
+# Round C held-out configuration validation
+100/100 unseen P, 161,000 image evaluations on original 1,610-image Test-dev; same D04. Original A-only regressors/calibrators remain frozen. 606 known P excluded, 5622 available configuration receipts inspected. Separate uniform/lower-complexity/boundary strata. Original 10% reference and 3/5/7 sensitivities. This is unseen P, not independent images or full-detector Gap validation. No training.

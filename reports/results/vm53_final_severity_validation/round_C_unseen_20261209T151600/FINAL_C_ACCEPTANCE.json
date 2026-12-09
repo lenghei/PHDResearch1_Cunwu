@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "new_P": 100,
+  "images": 161000,
+  "known_P_excluded": 606,
+  "source_configuration_receipts": 5622,
+  "A_B_C_cells": 300,
+  "GPU_seconds": 13453.872859499883,
+  "cumulative_GPU_seconds": 42522.37706189975,
+  "remaining_24h_seconds": 43877.62293810025,
+  "peak_C": 81,
+  "no_B_or_C_refit": true,
+  "new_training_epochs": 0,
+  "figures": 4
+}

@@ -1,0 +1,14 @@
+{
+  "source_run": "round_C_unseen_20261209T151600",
+  "archive_SHA256SUMS_sha256": "06018d164090c2e75e0e3ed4c93b55e743fef24bb5481534be5e1c838e79daf8",
+  "source_code_sha256": {
+    "execute_round_c.py": "394103677ad71cd6a0977d2c37117591bc01dc987ef1e229b2259e196179bfbd",
+    "round_c.py": "29494b52be7731422ebe0498aed93e4d5f011e907aea3bf123d19794af00a2cc",
+    "round_c_analysis.py": "c8c7b3de8379d0a3c8caab2e96e069402969bf9d1797c70d0ad12b1b5c9bbbd5",
+    "validate_sat_c.py": "5c9c1b4de315e32e48a9e22b22a851b7612961d91d789d10466d7202bea0c1af"
+  },
+  "source_model_freeze_sha256": "e913e892d4cf44b69acaaccd9363cb8fcc13b16963f074a1540047cb9ece6cb1",
+  "source_design_sha256": "82a3215d31f19063da7ceb7774b89d8176697550ee951633e963d65b98cb52cb",
+  "known_exclusion_sha256": "0c3eeda61f9295f62bc5530bcb4b15e3cf9cedfccb9ed7185ff8af72ec2c2ac5",
+  "scope": "Publication provenance receipt; local raw archive remains unchanged"
+}
