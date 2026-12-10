@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "new_P": 500,
+  "images": 805000,
+  "GPU_seconds": 67395.46617230028,
+  "remaining_special_GPU_seconds": 105404.53382769972,
+  "peak_C": 82,
+  "old_GPU_budget_reset": false,
+  "new_YOLO_epochs": 0,
+  "figures": 6,
+  "known_P_exclusion": 706,
+  "source_model_freeze_sha": "c892b243f08c9a71c2ae71b46a46e4b0c76470f947013edc2b57248b6d45d87a",
+  "no_B_C_new_refit": true
+}

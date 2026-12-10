@@ -1,0 +1,7 @@
+﻿size,model,estimator,fit_P,original_calibration_P,A_calibration_P,original_radius90,A_radius90,scope
+large,M0,RF,160,40,100,16.228842447375648,20.81782582253161,A-only D04 interval calibration; not B/C/500
+large,M0,Ridge,160,40,100,15.574852074120383,14.100561453210894,A-only D04 interval calibration; not B/C/500
+large,M1,RF,160,40,100,15.559945774163488,20.201005138674518,A-only D04 interval calibration; not B/C/500
+large,M1,Ridge,160,40,100,15.519579121852864,14.022465384825281,A-only D04 interval calibration; not B/C/500
+large,M2,RF,160,40,100,14.999266297620657,17.965547693377786,A-only D04 interval calibration; not B/C/500
+large,M2,Ridge,160,40,100,13.420674669394998,13.346748539831978,A-only D04 interval calibration; not B/C/500

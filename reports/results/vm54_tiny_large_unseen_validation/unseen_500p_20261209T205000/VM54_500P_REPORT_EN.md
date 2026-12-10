@@ -1,0 +1,2 @@
+# VM54 — 500 unseen P size-specific prediction validation
+500/500; 805,000 image evaluations, same D04 and VisDrone Test-dev. Tiny frozen original models and A calibration; new Large models fitted on primary 160 P groups (40 original calibration groups), A-only interval calibration. No B/C/new outcomes used. 250 uniform, 125 lower-complexity, 75 Tiny boundary, 50 Large predicted quintiles. Separate cohort metrics; not independent images or full-space Gap. See evidence CSVs.
